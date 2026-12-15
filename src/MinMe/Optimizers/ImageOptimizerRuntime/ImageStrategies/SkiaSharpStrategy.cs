@@ -162,7 +162,7 @@ public class SkiaSharpStrategy(
                     canvas.RotateDegrees(270);
                     break;
             }
-            canvas.DrawBitmap(source, 0, 0);
+            canvas.DrawBitmap(source, 0, 0, SKSamplingOptions.Default);
             return oriented;
         }
         catch
