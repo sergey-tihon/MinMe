@@ -87,13 +87,12 @@ internal abstract class OptimizerBase<TRootPart>(
     {
         token.ThrowIfCancellationRequested();
 
-        var batchSize = Options.DegreeOfParallelism < 0
-            ? Environment.ProcessorCount
-            : Options.DegreeOfParallelism;
+        var degreeOfParallelism =
+            Options.DegreeOfParallelism <= 0 ? Environment.ProcessorCount : Options.DegreeOfParallelism;
 
         // Open XML package streams are not safe to read and write concurrently. Snapshot a bounded batch,
         // transform those independent streams in parallel, then commit results serially.
-        foreach (var batch in imagesMetadata.Chunk(batchSize))
+        foreach (var batch in imagesMetadata.Chunk(degreeOfParallelism))
         {
             var sources = new List<(string Key, ImageMetadata Metadata, Stream Source)>(batch.Length);
             foreach (var pair in batch)
@@ -133,7 +132,7 @@ internal abstract class OptimizerBase<TRootPart>(
                     Enumerable.Range(0, sources.Count),
                     new ParallelOptions
                     {
-                        MaxDegreeOfParallelism = Options.DegreeOfParallelism,
+                        MaxDegreeOfParallelism = degreeOfParallelism,
                         CancellationToken = token,
                     },
                     index =>

@@ -9,7 +9,8 @@ public class OptimizeResult
     public long FileSizeAfter { get; set; }
 
     [JsonIgnore]
-    public double Compression => 100.0 * (1.0 - FileSizeAfter / FileSizeBefore);
+    public double Compression =>
+        FileSizeBefore == 0 ? 0.0 : 100.0 * (1.0 - (double)FileSizeAfter / FileSizeBefore);
 
     public List<string>? Errors { get; set; }
 }
