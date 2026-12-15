@@ -8,7 +8,7 @@ namespace MinMe.Optimizers.ImageOptimizerRuntime.ImageStrategies;
 /// <summary>Provides shared image-transforming behavior for image strategies.</summary>
 public abstract class ImageBaseStrategy(RecyclableMemoryStreamManager streamManager) : IImageStrategy
 {
-    protected RecyclableMemoryStreamManager StreamManager { get; } = streamManager;
+    protected readonly RecyclableMemoryStreamManager StreamManager = streamManager;
 
     public abstract Stream? Transform(Stream imageStream, ImageCrop? crop, Size? size);
 

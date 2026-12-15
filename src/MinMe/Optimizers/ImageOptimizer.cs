@@ -16,42 +16,55 @@ public class ImageOptimizer(RecyclableMemoryStreamManager? memoryStreamManager =
         Stream stream,
         out OptimizeDiagnostic diagnostic,
         ImageOptimizerOptions? options = null,
-        CancellationToken cancellationToken = default
+        CancellationToken? token = null
     )
     {
+        var cancellationToken = token ?? CancellationToken.None;
         options ??= new ImageOptimizerOptions();
         diagnostic = new OptimizeDiagnostic();
 
         // Copy of the original stream that will be modified in-place
         var memoryStream = _memoryStreamManager.GetStream();
-        stream.CopyTo(memoryStream);
-
-        switch (fileType.ToLowerInvariant())
-        {
-            case ".pptx":
-                memoryStream.Position = 0;
-                TransformPptxStream(memoryStream, diagnostic, options, cancellationToken);
-                break;
-            case ".docx":
-                memoryStream.Position = 0;
-                TransformDocxStream(memoryStream, diagnostic, options, cancellationToken);
-                break;
-            default:
-                var message = $"ImageOptimizer cannot process {fileType}.";
-                diagnostic.Errors.Add(new OptimizeError("/", message));
-                break;
-        }
-
-        memoryStream.Position = 0;
         try
         {
-            return options.ReZipAfterOptimization
-                ? ReZip(memoryStream, cancellationToken)
-                : memoryStream;
+            stream.CopyTo(memoryStream);
+            switch (fileType.ToLowerInvariant())
+            {
+                case ".pptx":
+                    memoryStream.Position = 0;
+                    TransformPptxStream(memoryStream, diagnostic, options, cancellationToken);
+                    break;
+                case ".docx":
+                    memoryStream.Position = 0;
+                    TransformDocxStream(memoryStream, diagnostic, options, cancellationToken);
+                    break;
+                default:
+                    var message = $"ImageOptimizer cannot process {fileType}.";
+                    diagnostic.Errors.Add(new OptimizeError("/", message));
+                    break;
+            }
+
+            memoryStream.Position = 0;
+            if (!options.ReZipAfterOptimization)
+                return memoryStream;
+
+            Stream packedStream;
+            try
+            {
+                packedStream = ReZip(memoryStream, cancellationToken);
+            }
+            catch (Exception e) when (e is not OperationCanceledException)
+            {
+                memoryStream.Position = 0;
+                return memoryStream; // not Zip archive?
+            }
+            memoryStream.Dispose();
+            return packedStream;
         }
         catch
         {
-            return memoryStream; // not Zip archive?
+            memoryStream.Dispose();
+            throw;
         }
     }
 
@@ -153,12 +166,11 @@ public class ImageOptimizer(RecyclableMemoryStreamManager? memoryStreamManager =
 
     private Stream ReZip(Stream stream, CancellationToken token)
     {
-        using (stream)
+        using var zip = new ZipArchive(stream, ZipArchiveMode.Read, leaveOpen: true);
+        var packedStream = _memoryStreamManager.GetStream();
+        try
         {
-            using var zip = new ZipArchive(stream, ZipArchiveMode.Read, false);
-
-            var packedStream = _memoryStreamManager.GetStream();
-            using (var newZip = new ZipArchive(packedStream, ZipArchiveMode.Create, true))
+            using (var newZip = new ZipArchive(packedStream, ZipArchiveMode.Create, leaveOpen: true))
             {
                 foreach (var entry in zip.Entries)
                 {
@@ -174,6 +186,11 @@ public class ImageOptimizer(RecyclableMemoryStreamManager? memoryStreamManager =
 
             packedStream.Position = 0;
             return packedStream;
+        }
+        catch
+        {
+            packedStream.Dispose();
+            throw;
         }
     }
 }

@@ -2,435 +2,456 @@
   {
     "FileName": "dl-tutorials/ppts/Week10a Neural Style.pptx",
     "FileSizeBefore": 12264320,
-    "FileSizeAfter": 1787323
+    "FileSizeAfter": 1789691
   },
   {
     "FileName": "dl-tutorials/ppts/Week10b Generative Adversarial Network.pptx",
     "FileSizeBefore": 46823904,
-    "FileSizeAfter": 5663574
+    "FileSizeAfter": 5610009
   },
   {
     "FileName": "dl-tutorials/ppts/Week10c Little More on GAN.pptx",
     "FileSizeBefore": 15696800,
-    "FileSizeAfter": 1326177
+    "FileSizeAfter": 1322408
   },
   {
     "FileName": "dl-tutorials/ppts/Week10c Neural Style Code.pptx",
     "FileSizeBefore": 7459914,
-    "FileSizeAfter": 1154329
+    "FileSizeAfter": 1154842
   },
   {
     "FileName": "dl-tutorials/ppts/Week10d CNN finetune with VGG (use_vgg, cnn_finetune_vgg).pptx",
     "FileSizeBefore": 13453042,
-    "FileSizeAfter": 2391798,
+    "FileSizeAfter": 2392721,
     "Errors": [
-      "[/ppt/media/image25.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image25.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dl-tutorials/ppts/Week10e Implementing DCGAN.pptx",
     "FileSizeBefore": 899182,
-    "FileSizeAfter": 315916
+    "FileSizeAfter": 314983
   },
   {
     "FileName": "dl-tutorials/ppts/Week1a Ubuntu in VirtualBox.pptx",
     "FileSizeBefore": 9737099,
-    "FileSizeAfter": 1838419
+    "FileSizeAfter": 1843280
   },
   {
     "FileName": "dl-tutorials/ppts/Week1b Course introduction.pptx",
     "FileSizeBefore": 14405355,
-    "FileSizeAfter": 1895604,
+    "FileSizeAfter": 10527157,
     "Errors": [
-      "[/ppt/media/image2.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image14.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image2.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dl-tutorials/ppts/Week1c Brief Intro to deep learning and tools.pptx",
     "FileSizeBefore": 5417017,
-    "FileSizeAfter": 536858
+    "FileSizeAfter": 537585
   },
   {
     "FileName": "dl-tutorials/ppts/Week1d What we will learn.pptx",
     "FileSizeBefore": 34904668,
-    "FileSizeAfter": 5596243,
+    "FileSizeAfter": 6713630,
     "Errors": [
-      "[/ppt/media/image11.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image13.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image14.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image15.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image27.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image10.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image11.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image13.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image14.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image15.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image27.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image9.gif] [NotSupportedException] Animated Gif images are not supported"
     ]
   },
   {
     "FileName": "dl-tutorials/ppts/Week1e Introduction to CNNs (AlexNet).pptx",
     "FileSizeBefore": 13438078,
-    "FileSizeAfter": 3482930,
+    "FileSizeAfter": 3526507,
     "Errors": [
-      "[/ppt/media/image68.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image4.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image68.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dl-tutorials/ppts/Week1f Basics of Python (basic_python).pptx",
     "FileSizeBefore": 3525937,
-    "FileSizeAfter": 1618758
+    "FileSizeAfter": 1619065
   },
   {
     "FileName": "dl-tutorials/ppts/Week2a Terminologies.pptx",
     "FileSizeBefore": 12241195,
-    "FileSizeAfter": 1706669,
+    "FileSizeAfter": 4759611,
     "Errors": [
-      "[/ppt/media/image1.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image13.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image14.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image15.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image17.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image18.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image19.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image2.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image20.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image21.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image3.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image4.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image5.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image6.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image7.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image8.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image9.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image1.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image10.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image11.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image12.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image13.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image14.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image15.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image17.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image18.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image19.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image2.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image20.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image21.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image3.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image4.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image5.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image6.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image7.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image8.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image9.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dl-tutorials/ppts/Week2b Modern CNNs.pptx",
     "FileSizeBefore": 13464491,
-    "FileSizeAfter": 3470130,
+    "FileSizeAfter": 3513781,
     "Errors": [
-      "[/ppt/media/image68.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image4.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image68.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dl-tutorials/ppts/Week2c ImgHandling (basic_imgprocess).pptx",
     "FileSizeBefore": 6044277,
-    "FileSizeAfter": 961913
+    "FileSizeAfter": 962583
   },
   {
     "FileName": "dl-tutorials/ppts/Week2d MNIST (basic_mnist).pptx",
     "FileSizeBefore": 1504241,
-    "FileSizeAfter": 549878
+    "FileSizeAfter": 550186
   },
   {
     "FileName": "dl-tutorials/ppts/Week3a Regulaziation.pptx",
     "FileSizeBefore": 5261859,
-    "FileSizeAfter": 1150787
+    "FileSizeAfter": 1147253
   },
   {
     "FileName": "dl-tutorials/ppts/Week3b AlphaGo.pptx",
     "FileSizeBefore": 9079692,
-    "FileSizeAfter": 4121057
+    "FileSizeAfter": 4119937
   },
   {
     "FileName": "dl-tutorials/ppts/Week3c TensorFlow101 (basic_tensorflow).pptx",
     "FileSizeBefore": 1798747,
-    "FileSizeAfter": 781694
+    "FileSizeAfter": 770885
   },
   {
     "FileName": "dl-tutorials/ppts/Week3d Logistic regression.pptx",
     "FileSizeBefore": 46105715,
-    "FileSizeAfter": 4030909,
+    "FileSizeAfter": 4162238,
     "Errors": [
-      "[/ppt/media/image10.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image11.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image12.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image13.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image14.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image15.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image16.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image17.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image18.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image19.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image20.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image21.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image22.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image23.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image8.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image9.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image10.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image11.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image12.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image13.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image14.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image15.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image16.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image17.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image18.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image19.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image20.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image21.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image22.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image23.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image8.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image9.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dl-tutorials/ppts/Week4a Optimizaiton methods.pptx",
     "FileSizeBefore": 15002134,
-    "FileSizeAfter": 1704648,
+    "FileSizeAfter": 10603081,
     "Errors": [
-      "[/ppt/media/image32.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image33.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image34.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image26.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image27.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image28.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image29.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image30.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image32.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image33.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image34.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image35.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image8.gif] [NotSupportedException] Animated Gif images are not supported"
     ]
   },
   {
     "FileName": "dl-tutorials/ppts/Week4b Restricted Boltzmann machine.pptx",
     "FileSizeBefore": 5102255,
-    "FileSizeAfter": 1306456,
+    "FileSizeAfter": 1287951,
     "Errors": [
-      "[/ppt/media/image1.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image1.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dl-tutorials/ppts/Week4c Multi-layer perceptron (mlp_mnist_simple).pptx",
     "FileSizeBefore": 28501201,
-    "FileSizeAfter": 2694676,
+    "FileSizeAfter": 2771221,
     "Errors": [
-      "[/ppt/media/image1.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image2.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image3.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image4.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image5.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image6.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image7.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image8.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image9.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image1.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image2.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image3.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image4.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image5.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image6.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image7.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image8.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image9.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dl-tutorials/ppts/Week4d Generate your own dataset (basic_gendataset).pptx",
     "FileSizeBefore": 2650672,
-    "FileSizeAfter": 700816
+    "FileSizeAfter": 700954
   },
   {
     "FileName": "dl-tutorials/ppts/Week5a Semantic segmentations.pptx",
     "FileSizeBefore": 19183176,
-    "FileSizeAfter": 4348195
+    "FileSizeAfter": 4332775
   },
   {
     "FileName": "dl-tutorials/ppts/Week5b Implementing CNN.pptx",
     "FileSizeBefore": 6329404,
-    "FileSizeAfter": 2791406
+    "FileSizeAfter": 2792650
   },
   {
     "FileName": "dl-tutorials/ppts/Week5c Using Custom Dataset.pptx",
     "FileSizeBefore": 4471101,
-    "FileSizeAfter": 1482921
+    "FileSizeAfter": 1483484
   },
   {
     "FileName": "dl-tutorials/ppts/Week5d Implementing Modern CNN.pptx",
     "FileSizeBefore": 2902020,
-    "FileSizeAfter": 1269194
+    "FileSizeAfter": 1269589
   },
   {
     "FileName": "dl-tutorials/ppts/Week6a Residual Networks and Analysis.pptx",
     "FileSizeBefore": 6259336,
-    "FileSizeAfter": 1126266,
+    "FileSizeAfter": 1112016,
     "Errors": [
-      "[/ppt/media/image6.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image6.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dl-tutorials/ppts/Week6b Weakly supervised localization.pptx",
     "FileSizeBefore": 37566765,
-    "FileSizeAfter": 31151542,
+    "FileSizeAfter": 31118045,
     "Errors": [
-      "[/ppt/media/image11.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image12.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image13.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image14.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image15.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image16.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image17.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image19.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image20.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image22.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image23.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image24.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image25.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image26.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image27.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image28.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image29.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image30.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image31.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image32.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image33.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image34.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image35.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image36.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image37.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image38.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image39.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image41.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image7.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image9.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image11.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image12.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image13.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image14.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image15.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image16.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image17.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image19.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image20.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image22.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image23.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image24.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image25.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image26.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image27.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image28.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image29.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image30.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image31.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image32.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image33.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image34.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image35.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image36.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image37.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image38.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image39.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image41.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image7.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image9.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dl-tutorials/ppts/Week6c Implementing DAE and DCAE.pptx",
     "FileSizeBefore": 14985598,
-    "FileSizeAfter": 2673614,
+    "FileSizeAfter": 3558873,
     "Errors": [
-      "[/ppt/media/image2.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image28.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image29.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image3.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image30.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image31.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image32.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image4.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image1.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image2.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image22.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image28.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image29.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image3.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image30.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image31.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image32.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image4.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image5.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image7.gif] [NotSupportedException] Animated Gif images are not supported"
     ]
   },
   {
     "FileName": "dl-tutorials/ppts/Week6d Implementing CAM.pptx",
     "FileSizeBefore": 5292150,
-    "FileSizeAfter": 1455424
+    "FileSizeAfter": 1456358
   },
   {
     "FileName": "dl-tutorials/ppts/Week7a Image detection (RCNN, SPPnet, FastRCNN, FasterRCNN).pptx",
     "FileSizeBefore": 26812277,
-    "FileSizeAfter": 4770064
+    "FileSizeAfter": 4773419
   },
   {
     "FileName": "dl-tutorials/ppts/Week7b Other dections (YOLO, SSD, AttentionNet).pptx",
     "FileSizeBefore": 48863069,
-    "FileSizeAfter": 36610027
+    "FileSizeAfter": 37090534
   },
   {
     "FileName": "dl-tutorials/ppts/Week7c Using a custom dataset (git@sjchoi86-face_recognition).pptx",
     "FileSizeBefore": 4784097,
-    "FileSizeAfter": 2107013
+    "FileSizeAfter": 2107859
   },
   {
     "FileName": "dl-tutorials/ppts/Week8a Visual QnA.pptx",
     "FileSizeBefore": 32803221,
-    "FileSizeAfter": 5082311
+    "FileSizeAfter": 5200771
   },
   {
     "FileName": "dl-tutorials/ppts/Week8b Deep reinforcement learning.pptx",
     "FileSizeBefore": 6267336,
-    "FileSizeAfter": 2729093
+    "FileSizeAfter": 2731299
   },
   {
     "FileName": "dl-tutorials/ppts/Week8c Implementing RNN (rnn_mnist_simple).pptx",
     "FileSizeBefore": 3179027,
-    "FileSizeAfter": 1245026
+    "FileSizeAfter": 1245724
   },
   {
     "FileName": "dl-tutorials/ppts/Week8d Implementing RNN in TF1-0-1.pptx",
     "FileSizeBefore": 10127631,
-    "FileSizeAfter": 3661077
+    "FileSizeAfter": 3662354
   },
   {
     "FileName": "dl-tutorials/ppts/Week9a Basics of RNN.pptx",
     "FileSizeBefore": 5777159,
-    "FileSizeAfter": 1154930,
+    "FileSizeAfter": 1155631,
     "Errors": [
-      "[/ppt/media/image17.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image17.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dl-tutorials/ppts/Week9b Handwrting Generation.pptx",
     "FileSizeBefore": 1599564,
-    "FileSizeAfter": 1171794
+    "FileSizeAfter": 1178213
   },
   {
     "FileName": "dl-tutorials/ppts/Week9c Image Captioning.pptx",
     "FileSizeBefore": 37656746,
-    "FileSizeAfter": 4599622
+    "FileSizeAfter": 4602253
   },
   {
     "FileName": "dl-tutorials/ppts/Week9d Implementing Word2Vec 2.pptx",
     "FileSizeBefore": 4851777,
-    "FileSizeAfter": 2552946
+    "FileSizeAfter": 2554078
   },
   {
     "FileName": "dl-tutorials/ppts/Week9e Implementing Hangul-RNN.pptx",
     "FileSizeBefore": 5627040,
-    "FileSizeAfter": 2335850
+    "FileSizeAfter": 2314402
   },
   {
     "FileName": "dl-tutorials/ppts/Week9f Word2Vec.pptx",
     "FileSizeBefore": 2579901,
-    "FileSizeAfter": 749192,
+    "FileSizeAfter": 749639,
     "Errors": [
-      "[/ppt/media/image1.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image1.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2018/Technical/Decks/.NET Core Microservice Development Made Easy with Azure Dev Spaces.pptx",
     "FileSizeBefore": 5507273,
-    "FileSizeAfter": 1774695
+    "FileSizeAfter": 1790727
   },
   {
     "FileName": "dotNETConf/2018/Technical/Decks/5 Azure Services Every .NET Developer Needs to Know.pptx",
     "FileSizeBefore": 2965201,
-    "FileSizeAfter": 1508582
+    "FileSizeAfter": 1516429
   },
   {
     "FileName": "dotNETConf/2018/Technical/Decks/A lap around docs.microsoft.com.pptx",
     "FileSizeBefore": 6436299,
-    "FileSizeAfter": 2806273
+    "FileSizeAfter": 2825147
   },
   {
     "FileName": "dotNETConf/2018/Technical/Decks/Artificial Intelligence and Machine Learning for Every .NET Developer.pptx",
     "FileSizeBefore": 23284287,
-    "FileSizeAfter": 13308416
+    "FileSizeAfter": 13417318
   },
   {
     "FileName": "dotNETConf/2018/Technical/Decks/Azure Durable Functions for Serverless .NET Orchestration.pptx",
     "FileSizeBefore": 11489689,
-    "FileSizeAfter": 7607737,
+    "FileSizeAfter": 7640611,
     "Errors": [
-      "[/ppt/media/image34.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image34.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2018/Technical/Decks/Blazor_Modern Web development with .NET and WebAssembly.pptx",
     "FileSizeBefore": 3186823,
-    "FileSizeAfter": 1631940
+    "FileSizeAfter": 1646854
   },
   {
     "FileName": "dotNETConf/2018/Technical/Decks/Build Great Libraries using .NET Standard.pptx",
     "FileSizeBefore": 3290616,
-    "FileSizeAfter": 1773466
+    "FileSizeAfter": 1776562
   },
   {
     "FileName": "dotNETConf/2018/Technical/Decks/Building resilient microservices with .NET on Azure Service Fabric.pptx",
     "FileSizeBefore": 3145185,
-    "FileSizeAfter": 1591066
+    "FileSizeAfter": 1607714
   },
   {
     "FileName": "dotNETConf/2018/Technical/Decks/Complete Awesomeness for Mobile .NET Developers.pptx",
     "FileSizeBefore": 16236376,
-    "FileSizeAfter": 7959348,
+    "FileSizeAfter": 10403211,
     "Errors": [
       "[/ppt/media/image42.png] Unsupported image crop L/T/R/B=1/46941/-1407/0",
-      "[/ppt/media/image49.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image44.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image49.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2018/Technical/Decks/dotNETConf2018-KEYNOTE.pptx",
     "FileSizeBefore": 78164067,
-    "FileSizeAfter": 8482802,
+    "FileSizeAfter": 10518321,
     "Errors": [
-      "[/ppt/media/image40.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image41.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image42.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image45.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image55.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image56.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image57.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image58.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image59.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image60.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image61.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image62.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image63.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image64.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image66.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image67.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image70.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image71.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image40.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image41.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image42.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image44.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image45.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image55.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image56.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image57.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image58.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image59.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image60.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image61.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image62.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image63.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image64.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image66.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image67.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image70.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image71.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2018/Technical/Decks/DotNetDevOps.pptx",
     "FileSizeBefore": 14964636,
-    "FileSizeAfter": 5791054,
+    "FileSizeAfter": 5678535,
     "Errors": [
       "[/ppt/media/image108.png] Unsupported image crop L/T/R/B=0/-1127/0/589"
     ]
@@ -438,395 +459,426 @@
   {
     "FileName": "dotNETConf/2018/Technical/Decks/Entity Framework Core 2.2 and beyond.pptx",
     "FileSizeBefore": 3031543,
-    "FileSizeAfter": 1586344
+    "FileSizeAfter": 1594573
   },
   {
     "FileName": "dotNETConf/2018/Technical/Decks/Latest Productivity Updates in VS 2017 Update 15.8.pptx",
     "FileSizeBefore": 44063513,
-    "FileSizeAfter": 34606096
+    "FileSizeAfter": 34625867
   },
   {
     "FileName": "dotNETConf/2018/Technical/Decks/Make Games with .NET using Visual Studio, Unity, and PlayFab.pptx",
     "FileSizeBefore": 3675360,
-    "FileSizeAfter": 1730023
+    "FileSizeAfter": 1809598
   },
   {
-    "FileName": "dotNETConf/2018/Technical/Decks/Visual Studio for Mac Tips & Tricks.pptx",
+    "FileName": "dotNETConf/2018/Technical/Decks/Visual Studio for Mac Tips \u0026 Tricks.pptx",
     "FileSizeBefore": 3635151,
-    "FileSizeAfter": 1797177
+    "FileSizeAfter": 1808202
   },
   {
-    "FileName": "dotNETConf/2018/Technical/Decks/What's new in ASP.NET Core.pptx",
+    "FileName": "dotNETConf/2018/Technical/Decks/What\u0027s new in ASP.NET Core.pptx",
     "FileSizeBefore": 3122390,
-    "FileSizeAfter": 1631522,
+    "FileSizeAfter": 1642901,
     "Errors": [
       "[/ppt/media/image27.png] Unsupported image crop L/T/R/B=-1417/35427/1417/3437"
     ]
   },
   {
-    "FileName": "dotNETConf/2018/Technical/Decks/What's new with F# 4.5.pptx",
+    "FileName": "dotNETConf/2018/Technical/Decks/What\u0027s new with F# 4.5.pptx",
     "FileSizeBefore": 2963144,
-    "FileSizeAfter": 1525028
+    "FileSizeAfter": 1532875
   },
   {
     "FileName": "dotNETConf/2018/Technical/Decks/Whats Coming to Csharp.pptx",
     "FileSizeBefore": 3268850,
-    "FileSizeAfter": 1694180
+    "FileSizeAfter": 1721886
   },
   {
     "FileName": "dotNETConf/2018/Technical/DotnetConf2018_PresentationTemplate.pptx",
     "FileSizeBefore": 2993737,
-    "FileSizeAfter": 1549120
+    "FileSizeAfter": 1557800
   },
   {
     "FileName": "dotNETConf/2019/Technical/2019_09_23_DotnetConf2019_XamarinProductiveBeautiful.pptx",
     "FileSizeBefore": 90412517,
-    "FileSizeAfter": 9753870,
+    "FileSizeAfter": 56319406,
     "Errors": [
-      "[/ppt/media/image68.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image71.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image74.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image76.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image80.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image93.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image137.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image139.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image141.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image142.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image144.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image146.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image147.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image149.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image171.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image178.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image179.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image180.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image181.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image183.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image68.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image71.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image74.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image76.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image80.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image93.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2019/Technical/ABP.IO Open Source Web Application Framework for ASP.NET Core 3.0.pptx",
     "FileSizeBefore": 6060594,
-    "FileSizeAfter": 2182168
+    "FileSizeAfter": 2231840
   },
   {
     "FileName": "dotNETConf/2019/Technical/AppInsights-.NET Conf.pptx",
     "FileSizeBefore": 8797737,
-    "FileSizeAfter": 2341917
+    "FileSizeAfter": 5399372,
+    "Errors": [
+      "[/ppt/media/image28.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2019/Technical/ASP.NET Core Health Checks.pptx",
     "FileSizeBefore": 3967395,
-    "FileSizeAfter": 1746587
+    "FileSizeAfter": 1753040
   },
   {
     "FileName": "dotNETConf/2019/Technical/Async Streams in the Real World.pptx",
     "FileSizeBefore": 2900902,
-    "FileSizeAfter": 1437601
+    "FileSizeAfter": 1444383
   },
   {
     "FileName": "dotNETConf/2019/Technical/Awesome games with .NET, Visual Studio 2019 and Unity 2019.pptx",
     "FileSizeBefore": 3538830,
-    "FileSizeAfter": 1638938
+    "FileSizeAfter": 1708898
   },
   {
     "FileName": "dotNETConf/2019/Technical/Azure Services Every .NET Developer Needs to Know.pptx",
     "FileSizeBefore": 4182563,
-    "FileSizeAfter": 1740890
+    "FileSizeAfter": 1748140
   },
   {
     "FileName": "dotNETConf/2019/Technical/Blazor and Azure Functions for Serverless Websites.pptx",
     "FileSizeBefore": 4338025,
-    "FileSizeAfter": 2265179,
+    "FileSizeAfter": 2078645,
     "Errors": [
-      "[/ppt/media/image20.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image20.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2019/Technical/Bringing Big Data Analytics through Apache Spark to .NET.pptx",
     "FileSizeBefore": 4916927,
-    "FileSizeAfter": 1942721
+    "FileSizeAfter": 1803225
   },
   {
     "FileName": "dotNETConf/2019/Technical/Build Amazing Cloud Connected Apps With Xamarin, Azure, and App Center.pptx",
     "FileSizeBefore": 6897512,
-    "FileSizeAfter": 3611590,
+    "FileSizeAfter": 3946361,
     "Errors": [
-      "[/ppt/media/image47.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image47.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2019/Technical/Building Cloud Native Apps with .NET Core 3.0 and Kubernetes.pptx",
     "FileSizeBefore": 2828920,
-    "FileSizeAfter": 1407100
+    "FileSizeAfter": 1414013
   },
   {
     "FileName": "dotNETConf/2019/Technical/Building Full-stack C# Web Apps with Blazor in .NET Core 3.0.pptx",
     "FileSizeBefore": 9177278,
-    "FileSizeAfter": 5135685
+    "FileSizeAfter": 5200822
   },
   {
     "FileName": "dotNETConf/2019/Technical/Cryptography 101 with .NET Core.pptx",
     "FileSizeBefore": 2821840,
-    "FileSizeAfter": 1399512
+    "FileSizeAfter": 1406276
   },
   {
     "FileName": "dotNETConf/2019/Technical/Death to SQL Server! Long live SQL Server! How containerized SQL Server makes development easier.pptx",
     "FileSizeBefore": 3249811,
-    "FileSizeAfter": 1477580
+    "FileSizeAfter": 1537462
   },
   {
     "FileName": "dotNETConf/2019/Technical/DevOps for the .NET Developer.pptx",
     "FileSizeBefore": 8369447,
-    "FileSizeAfter": 2712968
+    "FileSizeAfter": 2847355
   },
   {
     "FileName": "dotNETConf/2019/Technical/Diagnostics Improvements in .NET Core 3.0.pptx",
     "FileSizeBefore": 3066913,
-    "FileSizeAfter": 1587478
+    "FileSizeAfter": 1595321
   },
   {
     "FileName": "dotNETConf/2019/Technical/DotNet conf InnerSourcing and Opensourcing.pptx",
     "FileSizeBefore": 20836851,
-    "FileSizeAfter": 9880559
+    "FileSizeAfter": 9987137
   },
   {
     "FileName": "dotNETConf/2019/Technical/dotNETConf2019_Keynote.pptx",
     "FileSizeBefore": 5214663,
-    "FileSizeAfter": 2657661
+    "FileSizeAfter": 2781026
   },
   {
     "FileName": "dotNETConf/2019/Technical/DotnetConf2019_PresentationTemplate.pptx",
     "FileSizeBefore": 2760734,
-    "FileSizeAfter": 1339875
+    "FileSizeAfter": 1346356
   },
   {
-    "FileName": "dotNETConf/2019/Technical/Durable Functions 2.0 – Stateful functions and orchestrations.pptx",
+    "FileName": "dotNETConf/2019/Technical/Durable Functions 2.0 \u2013 Stateful functions and orchestrations.pptx",
     "FileSizeBefore": 7883865,
-    "FileSizeAfter": 1624057,
+    "FileSizeAfter": 1644749,
     "Errors": [
-      "[/ppt/media/image19.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image19.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2019/Technical/Entity Framework Core 3.0 and beyond.pptx",
     "FileSizeBefore": 2768483,
-    "FileSizeAfter": 1347489
+    "FileSizeAfter": 1353973
   },
   {
     "FileName": "dotNETConf/2019/Technical/Get Started with DevOps for .NET Windows Desktop Apps and Visual Studio App Center.pptx",
     "FileSizeBefore": 2673160,
-    "FileSizeAfter": 1255297
+    "FileSizeAfter": 1262137
   },
   {
     "FileName": "dotNETConf/2019/Technical/How To Integrate ML.NET with a Chat Bot.pptx",
     "FileSizeBefore": 3128672,
-    "FileSizeAfter": 1503982
+    "FileSizeAfter": 1510643
   },
   {
     "FileName": "dotNETConf/2019/Technical/Increase your .NET Productivity with Visual Studio 2019.pptx",
     "FileSizeBefore": 2663569,
-    "FileSizeAfter": 1240495
+    "FileSizeAfter": 1247129
   },
   {
     "FileName": "dotNETConf/2019/Technical/Indexing and searching NuGet.org with Azure Functions and Search.pptx",
     "FileSizeBefore": 3924559,
-    "FileSizeAfter": 1751717
+    "FileSizeAfter": 1770304
   },
   {
     "FileName": "dotNETConf/2019/Technical/Introduction to GraphQL with .NET Core.pptx",
     "FileSizeBefore": 2888665,
-    "FileSizeAfter": 1406455
+    "FileSizeAfter": 1424646
   },
   {
     "FileName": "dotNETConf/2019/Technical/Modernizing .NET Desktop Applications with .NET Core.pptx",
     "FileSizeBefore": 3094506,
-    "FileSizeAfter": 1497264
+    "FileSizeAfter": 1495801
   },
   {
     "FileName": "dotNETConf/2019/Technical/Modernizing with .NET Core - Beyond the Basics.pptx",
     "FileSizeBefore": 2789562,
-    "FileSizeAfter": 1368394
+    "FileSizeAfter": 1374935
   },
   {
     "FileName": "dotNETConf/2019/Technical/Move your Web Forms app to .NET Core without rewriting everything.pptx",
     "FileSizeBefore": 2788012,
-    "FileSizeAfter": 1363958
+    "FileSizeAfter": 1371313
   },
   {
     "FileName": "dotNETConf/2019/Technical/My House Runs .NET.pptx",
     "FileSizeBefore": 34745627,
-    "FileSizeAfter": 18649257
+    "FileSizeAfter": 23754138,
+    "Errors": [
+      "[/ppt/media/image12.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image15.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2019/Technical/Orchard Core - DotNetConf.pptx",
     "FileSizeBefore": 2768039,
-    "FileSizeAfter": 1350152
+    "FileSizeAfter": 1356634
   },
   {
     "FileName": "dotNETConf/2019/Technical/Overview On Apriori Machine Learning Algorithm.pptx",
     "FileSizeBefore": 3870069,
-    "FileSizeAfter": 2029840
+    "FileSizeAfter": 2036654
   },
   {
-    "FileName": "dotNETConf/2019/Technical/PlayFab + Azure Functions + Visual Studio Code = Crazy Awesome Games!.pptx",
+    "FileName": "dotNETConf/2019/Technical/PlayFab \u002B Azure Functions \u002B Visual Studio Code = Crazy Awesome Games!.pptx",
     "FileSizeBefore": 2963316,
-    "FileSizeAfter": 1452264
+    "FileSizeAfter": 1458793
   },
   {
     "FileName": "dotNETConf/2019/Technical/Publish or perish - tricks to successfully ship your .NET Core 3 app.pptx",
     "FileSizeBefore": 2787217,
-    "FileSizeAfter": 1369021
+    "FileSizeAfter": 1375591
   },
   {
     "FileName": "dotNETConf/2019/Technical/The Future of Blazor on the Client.pptx",
     "FileSizeBefore": 4590470,
-    "FileSizeAfter": 1451438
+    "FileSizeAfter": 1458748
   },
   {
     "FileName": "dotNETConf/2019/Technical/Tips and Tricks for .NET Debugging in Visual Studio.pptx",
     "FileSizeBefore": 4618627,
-    "FileSizeAfter": 1891005
+    "FileSizeAfter": 2108560,
+    "Errors": [
+      "[/ppt/media/image14.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2019/Technical/Tips for moving to Core.pptx",
     "FileSizeBefore": 2833285,
-    "FileSizeAfter": 1410436
+    "FileSizeAfter": 1417216
   },
   {
     "FileName": "dotNETConf/2019/Technical/Tour around XAML tools in VS 2019 for WPF and UWP.pptx",
     "FileSizeBefore": 3580318,
-    "FileSizeAfter": 1640656
+    "FileSizeAfter": 1646388
   },
   {
     "FileName": "dotNETConf/2019/Technical/Versioning-DotNetConf.pptx",
     "FileSizeBefore": 2783907,
-    "FileSizeAfter": 1362662
+    "FileSizeAfter": 1369232
   },
   {
-    "FileName": "dotNETConf/2019/Technical/What's new in C# 8 - Part 2.pptx",
+    "FileName": "dotNETConf/2019/Technical/What\u0027s new in C# 8 - Part 2.pptx",
     "FileSizeBefore": 2764655,
-    "FileSizeAfter": 1346827
+    "FileSizeAfter": 1353336
   },
   {
-    "FileName": "dotNETConf/2019/Technical/What's New in F#.pptx",
-    "FileSizeBefore": 3630706,
-    "FileSizeAfter": 1556317
-  },
-  {
-    "FileName": "dotNETConf/2019/Technical/What's New in SignalR with .NET Core 3.0.pptx",
-    "FileSizeBefore": 3435372,
-    "FileSizeAfter": 1921284
-  },
-  {
-    "FileName": "dotNETConf/2019/Technical/What’s New in C#8.0  Part 1 Nullable Reference Types.pptx",
+    "FileName": "dotNETConf/2019/Technical/What\u2019s New in C#8.0  Part 1 Nullable Reference Types.pptx",
     "FileSizeBefore": 12123320,
-    "FileSizeAfter": 1866243
+    "FileSizeAfter": 1872734
+  },
+  {
+    "FileName": "dotNETConf/2019/Technical/What\u0027s New in F#.pptx",
+    "FileSizeBefore": 3630706,
+    "FileSizeAfter": 1562860
+  },
+  {
+    "FileName": "dotNETConf/2019/Technical/What\u0027s New in SignalR with .NET Core 3.0.pptx",
+    "FileSizeBefore": 3435372,
+    "FileSizeAfter": 1935681
   },
   {
     "FileName": "dotNETConf/2019/Technical/Whats new in ML.NET (.NET Conf 2019).pptx",
     "FileSizeBefore": 18087375,
-    "FileSizeAfter": 4480041
+    "FileSizeAfter": 4486185
   },
   {
     "FileName": "dotNETConf/2019/Technical/Why you should create your next library using .NET Standard.pptx",
     "FileSizeBefore": 2923655,
-    "FileSizeAfter": 1456723
+    "FileSizeAfter": 1464488
   },
   {
     "FileName": "dotNETConf/2020/FocusOnBlazor/Technical/Fritz-BlazorForWebForms.pptx",
     "FileSizeBefore": 3397643,
-    "FileSizeAfter": 1548323
+    "FileSizeAfter": 1644219
   },
   {
     "FileName": "dotNETConf/2020/FocusOnBlazor/Technical/Roth-Welcome-to-Blazor.pptx",
     "FileSizeBefore": 8862827,
-    "FileSizeAfter": 2927430
+    "FileSizeAfter": 3031076
   },
   {
     "FileName": "dotNETConf/2020/FocusOnMicroservices/Technical/AddingDAPR-DotNETConf.pptx",
     "FileSizeBefore": 12993155,
-    "FileSizeAfter": 1585014,
+    "FileSizeAfter": 1657130,
     "Errors": [
-      "[/ppt/media/image34.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image46.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image47.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image49.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image60.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image85.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image34.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image46.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image47.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image49.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image60.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image85.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2020/FocusOnMicroservices/Technical/Beyond-REST-and-RPC-Asynchronous-Eventing-and-Messaging-Patterns.pptx",
     "FileSizeBefore": 3032537,
-    "FileSizeAfter": 1208244
+    "FileSizeAfter": 1274258
   },
   {
     "FileName": "dotNETConf/2020/FocusOnMicroservices/Technical/DevelopDebugMicroservices.pptx",
     "FileSizeBefore": 3220936,
-    "FileSizeAfter": 1036744
+    "FileSizeAfter": 1457135,
+    "Errors": [
+      "[/ppt/media/image21.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2020/FocusOnMicroservices/Technical/dotNETMicroservices_Welcome.pptx",
     "FileSizeBefore": 18740236,
-    "FileSizeAfter": 10528006
+    "FileSizeAfter": 10645134
   },
   {
     "FileName": "dotNETConf/2020/FocusOnMicroservices/Technical/evolving-monoliths-dotnet5-kubernetes.pptx",
     "FileSizeBefore": 5061224,
-    "FileSizeAfter": 4161181
+    "FileSizeAfter": 4186542
   },
   {
     "FileName": "dotNETConf/2020/FocusOnMicroservices/Technical/TyeNetConfPresentation.pptx",
     "FileSizeBefore": 985582,
-    "FileSizeAfter": 428796
+    "FileSizeAfter": 477453
   },
   {
     "FileName": "dotNETConf/2020/FocusOnMicroservices/Technical/WhyMicroservices.pptx",
     "FileSizeBefore": 8091592,
-    "FileSizeAfter": 3577994
+    "FileSizeAfter": 3573271
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Abdalla_Sanderson_blazor-in-net5.pptx",
     "FileSizeBefore": 2206799,
-    "FileSizeAfter": 793728
+    "FileSizeAfter": 855838
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Achtman_dotnetconf2020-mlnet-in-real-world.pptx",
     "FileSizeBefore": 4820510,
-    "FileSizeAfter": 3278932
+    "FileSizeAfter": 3372650
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/adora_dotnetconf2020.pptx",
     "FileSizeBefore": 18904991,
-    "FileSizeAfter": 11020430
+    "FileSizeAfter": 14130091,
+    "Errors": [
+      "[/ppt/media/image10.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image7.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Ajaj_dotnetconf2020-building-react-apps-in-fsharp.pptx",
     "FileSizeBefore": 3442710,
-    "FileSizeAfter": 3002210
+    "FileSizeAfter": 3028736
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Bassi_Analyzing memory dumps of .NET applications.pptx",
     "FileSizeBefore": 8857043,
-    "FileSizeAfter": 6495067
+    "FileSizeAfter": 6510311
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Beltran_AI Enrichment with Azure Cognitive Search_NET Conf Latam 2020.pptx",
     "FileSizeBefore": 9115870,
-    "FileSizeAfter": 6679964
+    "FileSizeAfter": 6766179
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Brett-Parker-dotnetconf2020.pptx",
     "FileSizeBefore": 3459177,
-    "FileSizeAfter": 3014587
+    "FileSizeAfter": 3041955
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Condron_dotentConf2020_Tye.pptx",
     "FileSizeBefore": 5594329,
-    "FileSizeAfter": 4587622
+    "FileSizeAfter": 4632480
   },
   {
-    "FileName": "dotNETConf/2020/MainEvent/Technical/D'Souza_healthcheck-clydedsouza-dotnetconf2020.pptx",
+    "FileName": "dotNETConf/2020/MainEvent/Technical/D\u0027Souza_healthcheck-clydedsouza-dotnetconf2020.pptx",
     "FileSizeBefore": 4195338,
-    "FileSizeAfter": 3323996
+    "FileSizeAfter": 3391503
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/dotentConf2020_Tye.pptx",
     "FileSizeBefore": 9561637,
-    "FileSizeAfter": 5601943
+    "FileSizeAfter": 5976533
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/dotnetconf2020_FoundationUpdate.pptx",
     "FileSizeBefore": 17440021,
-    "FileSizeAfter": 5323191,
+    "FileSizeAfter": 5408460,
     "Errors": [
       "[/ppt/media/image39.jpeg] Unsupported image crop L/T/R/B=-398/1/2/1"
     ]
@@ -834,60 +886,60 @@
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/dotnetconf2020_immol_phcart_porting.pptx",
     "FileSizeBefore": 12599685,
-    "FileSizeAfter": 9156440
+    "FileSizeAfter": 9555082
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/dotnetconf2020-deck-Dobretsberger.pptx",
     "FileSizeBefore": 4265932,
-    "FileSizeAfter": 3085040
+    "FileSizeAfter": 3108232
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/dotNETConf2020-keynote.pptx",
     "FileSizeBefore": 20482629,
     "FileSizeAfter": 20482629,
     "Errors": [
-      "[OpenXmlPackageException] The document cannot be opened because there is an invalid part with an unexpected content type. \r\n[Part Uri=/docMetadata/LabelInfo.xml], \r\n[Content Type=application/xml], \r\n[Expected Content Type=application/vnd.ms-office.classificationlabels+xml]."
+      "[OpenXmlPackageException] The document cannot be opened because there is an invalid part with an unexpected content type. \r\n[Part Uri=/docMetadata/LabelInfo.xml], \r\n[Content Type=application/xml], \r\n[Expected Content Type=application/vnd.ms-office.classificationlabels\u002Bxml]."
     ]
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Downie_dotnetConf_Effectively_diagnose_and_debug_.NET_in_Visual Studio.pptx",
     "FileSizeBefore": 3655806,
-    "FileSizeAfter": 2824640
+    "FileSizeAfter": 2882126
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Driscoll_dotnetconf2020-csharp-lsp.pptx",
     "FileSizeBefore": 5112096,
-    "FileSizeAfter": 3812317
+    "FileSizeAfter": 3857204
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Dumont_Havens_dotnetconf2020_Improve _Your_Productivity_with_Roslyn_Analyzers.pptx",
     "FileSizeBefore": 4444645,
-    "FileSizeAfter": 3889285
+    "FileSizeAfter": 3924707
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Felstead_Deck-NoNotes.pptx",
     "FileSizeBefore": 5601907,
-    "FileSizeAfter": 3160852
+    "FileSizeAfter": 3183295
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Franklin_Blazor_Session_State.pptx",
     "FileSizeBefore": 4954064,
-    "FileSizeAfter": 3173554
+    "FileSizeAfter": 3207546
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Fritz_IntroducingBlazorWebFormComponents.pptx",
     "FileSizeBefore": 5575179,
-    "FileSizeAfter": 4099981
+    "FileSizeAfter": 4118464
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/gaster-http-apis.pptx",
     "FileSizeBefore": 4175561,
-    "FileSizeAfter": 3423995
+    "FileSizeAfter": 3471000
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Gnelson_DotNetConf2020.pptx",
     "FileSizeBefore": 12212505,
-    "FileSizeAfter": 7394133,
+    "FileSizeAfter": 7697690,
     "Errors": [
       "[/ppt/media/image14.png] Unsupported image crop L/T/R/B=2969/0/16050/-2"
     ]
@@ -895,262 +947,280 @@
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Gujral_Build and run an Azure Static Web App with a backend API.pptx",
     "FileSizeBefore": 6417998,
-    "FileSizeAfter": 4156534,
+    "FileSizeAfter": 4258670,
     "Errors": [
-      "[/ppt/media/image18.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image18.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Hawker_Pedri_MVVMToolkitDotNetConf.pptx",
     "FileSizeBefore": 10396293,
-    "FileSizeAfter": 5614225
+    "FileSizeAfter": 5705967
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Inusah_Buiding_native_android_apps_with.dotNET.pptx",
     "FileSizeBefore": 4916205,
-    "FileSizeAfter": 4362830
+    "FileSizeAfter": 4389952
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Jensen_DotNetConf_2020.pptx",
     "FileSizeBefore": 3439753,
-    "FileSizeAfter": 2956020
+    "FileSizeAfter": 2982467
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Juback_Building-Cross-Platform-Desktop-Apps-with-Electron-NET.pptx",
     "FileSizeBefore": 5432106,
-    "FileSizeAfter": 3080881,
+    "FileSizeAfter": 3116065,
     "Errors": [
-      "[/ppt/media/image5.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image5.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Levin_Accelerate_.NET_to_Azure_with_GitHub_Actions.pptx",
     "FileSizeBefore": 10645969,
-    "FileSizeAfter": 5752754
+    "FileSizeAfter": 6160175
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Likness_dotnetconf-efcore5-next-gen.pptx",
     "FileSizeBefore": 5186856,
-    "FileSizeAfter": 4296764
+    "FileSizeAfter": 4332207
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Lipton_dotnetconf2020-mobile-blazor-bindings.pptx",
     "FileSizeBefore": 4423559,
-    "FileSizeAfter": 3625100
+    "FileSizeAfter": 3651781
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/lizzy-gallagher-dotnetconf2020-1.pptx",
     "FileSizeBefore": 4167868,
-    "FileSizeAfter": 3160932
+    "FileSizeAfter": 3217575
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Lyalin_dotnetconf2020-desktop-dmitry.pptx",
     "FileSizeBefore": 6264705,
-    "FileSizeAfter": 4980493
+    "FileSizeAfter": 5178692,
+    "Errors": [
+      "[/ppt/media/image9.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Matskas_Dandison_dotnetconf2020-Secure_Dev_Ops.pptx",
     "FileSizeBefore": 16796613,
-    "FileSizeAfter": 14485499
+    "FileSizeAfter": 14554947
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Miller_Hamed_dotnetconf-2020-UnityTools.pptx",
     "FileSizeBefore": 6400421,
-    "FileSizeAfter": 3391530
+    "FileSizeAfter": 3441818
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Newton-King_gRPC-dofnetconf-2020.pptx",
     "FileSizeBefore": 7615590,
-    "FileSizeAfter": 4408058
+    "FileSizeAfter": 6111326,
+    "Errors": [
+      "[/ppt/media/image19.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Nosenko_Asynchronous_Coroutines_with_C#.pptx",
     "FileSizeBefore": 2709439,
-    "FileSizeAfter": 1536770
+    "FileSizeAfter": 1690634
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Paez_test_readability_nicopaez.pptx",
     "FileSizeBefore": 906780,
-    "FileSizeAfter": 439637
+    "FileSizeAfter": 490459
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Powell_2020-get-your-jam-on-dotnetconf.pptx",
     "FileSizeBefore": 10821422,
-    "FileSizeAfter": 5880552
+    "FileSizeAfter": 6372689
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Rappl_DNC20_Microfrontends-Blazor.pptx",
     "FileSizeBefore": 20065770,
-    "FileSizeAfter": 9390059,
+    "FileSizeAfter": 9427068,
     "Errors": [
-      "[/ppt/media/image14.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image24.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image14.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image24.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Rian_dotnetconf2020_GitHub_Codespaces.pptx",
     "FileSizeBefore": 13475769,
-    "FileSizeAfter": 8655653
+    "FileSizeAfter": 9089242
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Richter_The_New_Improved_Azure_SDK_for_.NET.pptx",
     "FileSizeBefore": 7084465,
-    "FileSizeAfter": 4521957
+    "FileSizeAfter": 4542350
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Roth_modern-web-dev-with-blazor-and-dotnet5.pptx",
     "FileSizeBefore": 11629024,
-    "FileSizeAfter": 7014235
+    "FileSizeAfter": 7411241
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Rousos_dotnetconf-aks-diagnostics.pptx",
     "FileSizeBefore": 10029376,
-    "FileSizeAfter": 5590205
+    "FileSizeAfter": 5980337
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Shilkov_dotnetconf2020-pulumi.pptx",
     "FileSizeBefore": 12419482,
-    "FileSizeAfter": 7058398
+    "FileSizeAfter": 7464451
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Spencer_Lessons learned from YARP.pptx",
     "FileSizeBefore": 4336222,
-    "FileSizeAfter": 3064289
+    "FileSizeAfter": 3155936
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Turner_dotnetconf2020-levenshtein-distance.pptx",
     "FileSizeBefore": 5028198,
-    "FileSizeAfter": 4062748
+    "FileSizeAfter": 4094473
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Ukirade_Single file applications_HarishchandraUkirade.pptx",
     "FileSizeBefore": 4132759,
-    "FileSizeAfter": 3010198
+    "FileSizeAfter": 3116258
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Walker_Trailblazor.pptx",
     "FileSizeBefore": 7487437,
-    "FileSizeAfter": 5302775
+    "FileSizeAfter": 5328078
   },
   {
     "FileName": "dotNETConf/2020/MainEvent/Technical/Wengier_Source_generators.pptx",
     "FileSizeBefore": 625310,
-    "FileSizeAfter": 346686
+    "FileSizeAfter": 364511
   },
   {
-    "FileName": "dotNETConf/2021/FocusOnFSharp/Technical/DNF+FSSF-dotnetconf-session.pptx",
+    "FileName": "dotNETConf/2021/FocusOnFSharp/Technical/DNF\u002BFSSF-dotnetconf-session.pptx",
     "FileSizeBefore": 13615010,
-    "FileSizeAfter": 11208716
+    "FileSizeAfter": 11306763,
+    "Errors": [
+      "[/ppt/media/image39.png] Unsupported image crop L/T/R/B=0/0/-684/0"
+    ]
   },
   {
     "FileName": "dotNETConf/2021/FocusOnFSharp/Technical/fsharp-bonanza.pptx",
     "FileSizeBefore": 19712951,
-    "FileSizeAfter": 1456142
+    "FileSizeAfter": 1538878
   },
   {
     "FileName": "dotNETConf/2021/FocusOnWindows/Technical/An_Opinionated_Way_to_Deploy_Windows_Apps_using_GitHub_Actions.pptx",
     "FileSizeBefore": 12833708,
-    "FileSizeAfter": 5862866
+    "FileSizeAfter": 7838826,
+    "Errors": [
+      "[/ppt/media/image24.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2021/FocusOnWindows/Technical/blazor-hybrid-apps.pptx",
     "FileSizeBefore": 14990563,
-    "FileSizeAfter": 7470725
+    "FileSizeAfter": 7537820
   },
   {
     "FileName": "dotNETConf/2021/FocusOnWindows/Technical/desktop-apps-aad-msgraph-b2c.pptx",
     "FileSizeBefore": 30875461,
-    "FileSizeAfter": 15015623
+    "FileSizeAfter": 15996672,
+    "Errors": [
+      "[/ppt/media/image142.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2021/FocusOnWindows/Technical/dotnetconf-bringing-your-windows-forms-and-wpf-apps-to-arm-devices.pptx",
     "FileSizeBefore": 4476330,
-    "FileSizeAfter": 3242862
+    "FileSizeAfter": 3284244
   },
   {
     "FileName": "dotNETConf/2021/FocusOnWindows/Technical/dotnetconf-deploying-apps.pptx",
     "FileSizeBefore": 8265693,
-    "FileSizeAfter": 5101449
+    "FileSizeAfter": 5170156
   },
   {
     "FileName": "dotNETConf/2021/FocusOnWindows/Technical/dotnetconf-windows-apis-everywhere-deck.pptx",
     "FileSizeBefore": 11035289,
-    "FileSizeAfter": 5742115
+    "FileSizeAfter": 6161110
   },
   {
     "FileName": "dotNETConf/2021/FocusOnWindows/Technical/dotNETConf-Windows-keynote.pptx",
     "FileSizeBefore": 25055821,
-    "FileSizeAfter": 14874540
+    "FileSizeAfter": 14966619
   },
   {
     "FileName": "dotNETConf/2021/FocusOnWindows/Technical/dotNETConf-Windows-ReunionWinUI.pptx",
     "FileSizeBefore": 7880202,
-    "FileSizeAfter": 6926520
+    "FileSizeAfter": 6971447
   },
   {
     "FileName": "dotNETConf/2021/FocusOnWindows/Technical/WebView2DotNetConf.pptx",
     "FileSizeBefore": 13574820,
-    "FileSizeAfter": 7814480
+    "FileSizeAfter": 7821649
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Creative/dotnetconf2021-deck-template.pptx",
     "FileSizeBefore": 10577382,
-    "FileSizeAfter": 5687442
+    "FileSizeAfter": 6077824
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Abraham_Modern_Web_Applications_with_SAFE_Stack.pptx",
     "FileSizeBefore": 5401217,
-    "FileSizeAfter": 4432754
+    "FileSizeAfter": 4457260
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Achtman-Quintanilla_ML.NET_Machine_learning.pptx",
     "FileSizeBefore": 4107996,
-    "FileSizeAfter": 3195625
+    "FileSizeAfter": 3222893
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Bond_Supercharging_your_cloud_applications_with_Orleans.pptx",
     "FileSizeBefore": 27663383,
-    "FileSizeAfter": 6582260
+    "FileSizeAfter": 6822726
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Carpenter-Houghton-Sullivan_Stories_from_interning_on_the_.NET_team.pptx",
     "FileSizeBefore": 16022893,
-    "FileSizeAfter": 9443647
+    "FileSizeAfter": 9509318
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Charbeneau_Responsive_&_Adaptive​_Tactics_for_Blazor_Apps​.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Charbeneau_Responsive_\u0026_Adaptive\u200B_Tactics_for_Blazor_Apps\u200B.pptx",
     "FileSizeBefore": 6323795,
-    "FileSizeAfter": 4629643
+    "FileSizeAfter": 4652619
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Chu-Cavalcante_Serverless_.NET_6​_with_Azure_Functions.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Chu-Cavalcante_Serverless_.NET_6\u200B_with_Azure_Functions.pptx",
     "FileSizeBefore": 11749040,
-    "FileSizeAfter": 6519582
+    "FileSizeAfter": 6910506
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Chu-Cotin_Full-stack_.NET​_with_Blazor_WebAssembly_​and_Azure_Static_Web_Apps.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Chu-Cotin_Full-stack_.NET\u200B_with_Blazor_WebAssembly_\u200Band_Azure_Static_Web_Apps.pptx",
     "FileSizeBefore": 11595018,
-    "FileSizeAfter": 6325596
+    "FileSizeAfter": 6733962
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Columbie_Host,_deploy_and_scale_ASP.NET_Core_Blazor_Server.pptx",
     "FileSizeBefore": 6972434,
-    "FileSizeAfter": 4721857
+    "FileSizeAfter": 5076411,
+    "Errors": [
+      "[/ppt/media/image12.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Dera_30_minutes_of_Testing_in_.NET.pptx",
     "FileSizeBefore": 4041657,
-    "FileSizeAfter": 3148579
+    "FileSizeAfter": 3175640
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Dollard-Syme_Whats_new_in_FSharp_6.pptx",
     "FileSizeBefore": 5970149,
-    "FileSizeAfter": 5134390
+    "FileSizeAfter": 5162056
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/dotnetconf2021-Keynote.pptx",
     "FileSizeBefore": 21235029,
-    "FileSizeAfter": 10088329,
+    "FileSizeAfter": 10173846,
     "Errors": [
       "[/ppt/media/image37.png] Unsupported image crop L/T/R/B=196/-865/29016/20618",
       "[/ppt/media/image81.jpeg] Unsupported image crop L/T/R/B=-203/-689/-811/0"
@@ -1159,46 +1229,46 @@
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Eini_Performance_Architecture.pptx",
     "FileSizeBefore": 4249206,
-    "FileSizeAfter": 2638595
+    "FileSizeAfter": 2641059
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/EngstromJess__Practical_tips_to_elevate_your_UX_and_accessibility.pptx",
     "FileSizeBefore": 10790947,
-    "FileSizeAfter": 5670114
+    "FileSizeAfter": 5595537
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Galloway-Wenzel_Create_a_web_UI_with_ASP.NET_Core_-_v2.pptx",
     "FileSizeBefore": 4881494,
-    "FileSizeAfter": 2491432,
+    "FileSizeAfter": 2538648,
     "Errors": [
       "[/ppt/media/image57.jpeg] Unsupported image crop L/T/R/B=10650/-950/15221/950",
       "[/ppt/media/image58.jpeg] Unsupported image crop L/T/R/B=6364/313/16562/-313"
     ]
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Hansen_What’s_new_in_bUnit_for_.NET_6​.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Hansen_What\u2019s_new_in_bUnit_for_.NET_6\u200B.pptx",
     "FileSizeBefore": 10778247,
-    "FileSizeAfter": 5767703
+    "FileSizeAfter": 6159344
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Hari_Feature_Management.pptx",
     "FileSizeBefore": 6720626,
-    "FileSizeAfter": 5084887
+    "FileSizeAfter": 5113146
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Harris_Not_Thinking_Small_-_My_Journey_to_Learning_.NET​.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Harris_Not_Thinking_Small_-_My_Journey_to_Learning_.NET\u200B.pptx",
     "FileSizeBefore": 1267135,
-    "FileSizeAfter": 754576
+    "FileSizeAfter": 782053
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Hartono_WindowsAppSDKSessionOutro.pptx",
     "FileSizeBefore": 41296,
-    "FileSizeAfter": 39990
+    "FileSizeAfter": 40141
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Houghton_.NET_Internet_of_Things.pptx",
     "FileSizeBefore": 37666611,
-    "FileSizeAfter": 8875189,
+    "FileSizeAfter": 9082456,
     "Errors": [
       "[/ppt/media/image63.png] Unsupported image crop L/T/R/B=1887/408/36246/-408",
       "[/ppt/media/image68.png] Unsupported image crop L/T/R/B=0/3/317/-4"
@@ -1207,625 +1277,675 @@
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Kolesnikova_Machine_Learning_for_.NET_developers.pptx",
     "FileSizeBefore": 7259858,
-    "FileSizeAfter": 6140294
+    "FileSizeAfter": 6182929
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Laban_OSS_NuGet_Package_Explorer_From_WPF_to_WinUI_​_and_running_in_Browser.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Laban_OSS_NuGet_Package_Explorer_From_WPF_to_WinUI_\u200B_and_running_in_Browser.pptx",
     "FileSizeBefore": 6075579,
-    "FileSizeAfter": 4332255
+    "FileSizeAfter": 4402993
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Levin_Accelerate_.NET_to_Azure_with_GitHub_Actions_-_Again.pptx",
     "FileSizeBefore": 23664985,
-    "FileSizeAfter": 3277169
+    "FileSizeAfter": 22451538,
+    "Errors": [
+      "[/ppt/media/image9.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Likness_Modern_Data_APIs_with_EF_Core_and_GraphQL​.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Likness_Modern_Data_APIs_with_EF_Core_and_GraphQL\u200B.pptx",
     "FileSizeBefore": 4093043,
-    "FileSizeAfter": 3129596
+    "FileSizeAfter": 3156736
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Likness-Vickers_What’s_New_in_EF_Core_6​.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Likness-Vickers_What\u2019s_New_in_EF_Core_6\u200B.pptx",
     "FileSizeBefore": 6472488,
-    "FileSizeAfter": 4948282
+    "FileSizeAfter": 4997691
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Nayar_Blazor_&_GraphQL.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Nayar_Blazor_\u0026_GraphQL.pptx",
     "FileSizeBefore": 7903750,
-    "FileSizeAfter": 6008192
+    "FileSizeAfter": 6093547
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Nelson_Whats_new_for_SPAs_in_.NET_6.0_2.pptx",
     "FileSizeBefore": 10599384,
-    "FileSizeAfter": 5709134
+    "FileSizeAfter": 6099632
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Newton-King_High-performance_services_with_gRPC​_What’s_new_in_.NET_6.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Newton-King_High-performance_services_with_gRPC\u200B_What\u2019s_new_in_.NET_6.pptx",
     "FileSizeBefore": 5258582,
-    "FileSizeAfter": 3544218
+    "FileSizeAfter": 3592600
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Palmer-Noskowski​_Enhance_your_.NET_apps_with_Azure_Communication_Services.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Palmer-Noskowski\u200B_Enhance_your_.NET_apps_with_Azure_Communication_Services.pptx",
     "FileSizeBefore": 15798683,
-    "FileSizeAfter": 3488274
+    "FileSizeAfter": 3873574
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Patterson_Modern_.NET_Messaging_using_MassTransit.pptx",
     "FileSizeBefore": 10577892,
-    "FileSizeAfter": 5685898
+    "FileSizeAfter": 6076251
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Peirce_Building_A_Production_Ready_Blazor_WASM_App.pptx",
     "FileSizeBefore": 4606116,
-    "FileSizeAfter": 3343093
+    "FileSizeAfter": 3397827
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Perez_Creating_NFT_with_.NET.pptx",
     "FileSizeBefore": 5195263,
-    "FileSizeAfter": 3883232
+    "FileSizeAfter": 3930695
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Quintanilla-Naggaga_Build_.NET_Applications​_with_Visual_Studio_Code​.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Quintanilla-Naggaga_Build_.NET_Applications\u200B_with_Visual_Studio_Code\u200B.pptx",
     "FileSizeBefore": 14082427,
-    "FileSizeAfter": 8398804
+    "FileSizeAfter": 8782361
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Rebai_Deploy_an_application_for_Azure_Container_Registry​.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Rebai_Deploy_an_application_for_Azure_Container_Registry\u200B.pptx",
     "FileSizeBefore": 8062522,
-    "FileSizeAfter": 5664549
+    "FileSizeAfter": 5733829
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Ros_Benchmarking_ASP.NET_Applications_with_​_.NET_Crank​.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Ros_Benchmarking_ASP.NET_Applications_with_\u200B_.NET_Crank\u200B.pptx",
     "FileSizeBefore": 10882407,
-    "FileSizeAfter": 5705280
+    "FileSizeAfter": 6120347
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Roth_ASP.NET_Core_MVC_Razor_Pages_in_.NET6.pptx",
     "FileSizeBefore": 10693752,
-    "FileSizeAfter": 5798819
+    "FileSizeAfter": 6189440
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Roth_Enterprise-grade_Blazor_apps_with_.NET6.pptx",
     "FileSizeBefore": 19634991,
-    "FileSizeAfter": 10713242
+    "FileSizeAfter": 11128025
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Roth_Next-generation_Blazor_components_with_.NET6.pptx",
     "FileSizeBefore": 14700142,
-    "FileSizeAfter": 9528077
+    "FileSizeAfter": 9941352
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Sanderson_New_Blazor_WebAssembly_capabilities_in_.NET_6​.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Sanderson_New_Blazor_WebAssembly_capabilities_in_.NET_6\u200B.pptx",
     "FileSizeBefore": 12522122,
-    "FileSizeAfter": 7386694
+    "FileSizeAfter": 7795584
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Seth-Halfdane_Azure_Migrate_Migrating_Web_Apps_to_Azure_App_Services.pptx",
     "FileSizeBefore": 5151494,
-    "FileSizeAfter": 4169840
+    "FileSizeAfter": 4208619
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Sinclair_Bringing_your_Apps_to_Windows_11_on_ARM_​.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Sinclair_Bringing_your_Apps_to_Windows_11_on_ARM_\u200B.pptx",
     "FileSizeBefore": 5818532,
-    "FileSizeAfter": 3428444
+    "FileSizeAfter": 3456378
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Smith_CleanArchAspNetCore.pptx",
     "FileSizeBefore": 16175218,
-    "FileSizeAfter": 6299539
+    "FileSizeAfter": 6593905
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Soucoup_Power_Up_You_Development_with_Power_Apps_and​_Power_Automate.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Soucoup_Power_Up_You_Development_with_Power_Apps_and\u200B_Power_Automate.pptx",
     "FileSizeBefore": 9135647,
-    "FileSizeAfter": 3560074
+    "FileSizeAfter": 3570654
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Stannard_High_Performance_Systems_with_Akka.Streams.pptx",
     "FileSizeBefore": 4198810,
-    "FileSizeAfter": 3300661
+    "FileSizeAfter": 3332374
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Tardif_6_ways_to_get_started_with_.NET_6_and_App_Service.pptx",
     "FileSizeBefore": 4006144,
-    "FileSizeAfter": 3111373
+    "FileSizeAfter": 3138345
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Tosato-Minerva_OpenTelemetry_with_ASP.NET_Core_Minimal_APIs.pptx",
     "FileSizeBefore": 4276067,
-    "FileSizeAfter": 3212171
+    "FileSizeAfter": 3240817
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Versluis-Jesus_Welcome_to_Maui_Community_Toolkit​.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Versluis-Jesus_Welcome_to_Maui_Community_Toolkit\u200B.pptx",
     "FileSizeBefore": 12065655,
-    "FileSizeAfter": 6863709
+    "FileSizeAfter": 7268421
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Walker_Creating_Database-Agnostic​_Applications_with_EF_Core.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Walker_Creating_Database-Agnostic\u200B_Applications_with_EF_Core.pptx",
     "FileSizeBefore": 6015990,
-    "FileSizeAfter": 3828958
+    "FileSizeAfter": 3863614
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Washington_Blazor_Azure_B2C_Authentication_and_Authorization.pptx",
     "FileSizeBefore": 11391672,
-    "FileSizeAfter": 6995795
+    "FileSizeAfter": 7075340
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Wildermuth_Real_World_​Minimal_APIs.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Wildermuth_Real_World_\u200BMinimal_APIs.pptx",
     "FileSizeBefore": 5301498,
-    "FileSizeAfter": 3850509
+    "FileSizeAfter": 3878291
   },
   {
-    "FileName": "dotNETConf/2021/MainEvent/Technical/Yoo_Brand_New!​_Azure_Functions_OpenAPI_Extension_on_.NET_6​.pptx",
+    "FileName": "dotNETConf/2021/MainEvent/Technical/Yoo_Brand_New!\u200B_Azure_Functions_OpenAPI_Extension_on_.NET_6\u200B.pptx",
     "FileSizeBefore": 12279186,
-    "FileSizeAfter": 4236074
+    "FileSizeAfter": 4319030
   },
   {
     "FileName": "dotNETConf/2021/MainEvent/Technical/Yuknewicz.dapr.pptx",
     "FileSizeBefore": 22451926,
-    "FileSizeAfter": 12299868,
+    "FileSizeAfter": 14931351,
     "Errors": [
-      "[/ppt/media/image93.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image42.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image93.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2022/FocusOnMAUI/Technical/AuthenticateUsers - Call backend.pptx",
     "FileSizeBefore": 4817696,
-    "FileSizeAfter": 3752392
+    "FileSizeAfter": 3780314
   },
   {
     "FileName": "dotNETConf/2022/FocusOnMAUI/Technical/CodeReuseMAUI.pptx",
     "FileSizeBefore": 16045133,
-    "FileSizeAfter": 8889412,
+    "FileSizeAfter": 8968405,
     "Errors": [
-      "[/ppt/media/image55.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image59.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image60.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image61.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image63.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image64.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image86.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image87.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image88.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image89.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image92.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image95.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image55.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image59.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image60.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image61.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image63.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image64.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image86.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image87.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image88.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image89.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image92.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image95.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2022/FocusOnMAUI/Technical/dotnetconf--Lottie-Skottie - UnoPlatform - MAUI.pptx",
     "FileSizeBefore": 10087295,
-    "FileSizeAfter": 4184758
+    "FileSizeAfter": 7882449,
+    "Errors": [
+      "[/ppt/media/image10.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image13.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image9.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2022/FocusOnMAUI/Technical/dotnetconf-DevOps.pptx",
     "FileSizeBefore": 6212713,
-    "FileSizeAfter": 4803468
+    "FileSizeAfter": 4827440
   },
   {
     "FileName": "dotNETConf/2022/FocusOnMAUI/Technical/dotnetconf-MAUI-Keynote.pptx",
     "FileSizeBefore": 23156559,
-    "FileSizeAfter": 10720475
+    "FileSizeAfter": 10948327
   },
   {
     "FileName": "dotNETConf/2022/FocusOnMAUI/Technical/shaun-lawrence-building-real-time-games-with-dotnet-maui.pptx",
     "FileSizeBefore": 5276118,
-    "FileSizeAfter": 3670310
+    "FileSizeAfter": 3710941
   },
   {
     "FileName": "dotNETConf/2022/FocusOnMAUI/Technical/Zero to Mobile Database Hero - Learn to create online offline data storage capable cross-platform apps in 30 minutes - Without Slide Notes.pptx",
     "FileSizeBefore": 8526599,
-    "FileSizeAfter": 4345346
+    "FileSizeAfter": 4463689
   },
   {
     "FileName": "dotNETConf/2022/FocusOnMAUI/Technical/ZUMO-dotnetconf-aug2022.pptx",
     "FileSizeBefore": 5302169,
-    "FileSizeAfter": 3947644
+    "FileSizeAfter": 3989127
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Creative/DotNet_PPT_Template.pptx",
     "FileSizeBefore": 15338661,
-    "FileSizeAfter": 11214680
+    "FileSizeAfter": 11213019
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Anthony_Chu_Chu_Azure_Container_Apps_with_.NET.pptx",
     "FileSizeBefore": 24038402,
-    "FileSizeAfter": 8770637,
+    "FileSizeAfter": 8801746,
     "Errors": [
-      "[/ppt/media/image52.tiff] [NotSupportedException] Unsupported image format (Unimplemented)",
-      "[/ppt/media/image57.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image52.tiff] [NotSupportedException] Unsupported image format (InvalidInput)",
+      "[/ppt/media/image57.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Ayca_Bas_Bas_Miller_Building_Microsoft_Teams_Bots_using_NET_and_Teams Toolkit.pptx",
     "FileSizeBefore": 16821607,
-    "FileSizeAfter": 11970853
+    "FileSizeAfter": 11978260
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/brady_gaster_Gaster_Petit_Bond_Orleans_7.pptx",
     "FileSizeBefore": 18385985,
-    "FileSizeAfter": 11929469
+    "FileSizeAfter": 11966050
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Daniel_Roth_Roth_.NET_loves_WebAssembly.pptx",
     "FileSizeBefore": 20412699,
-    "FileSizeAfter": 14486198,
+    "FileSizeAfter": 15473375,
     "Errors": [
-      "[/ppt/media/image34.png] Unsupported image crop L/T/R/B=-22479/-36460/-22543/-36460"
+      "[/ppt/media/image34.png] Unsupported image crop L/T/R/B=-22479/-36460/-22543/-36460",
+      "[/ppt/media/image38.gif] [NotSupportedException] Animated Gif images are not supported"
     ]
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Daniel_Roth_Roth_State_of_ASP.NET_Core.pptx",
     "FileSizeBefore": 22322502,
-    "FileSizeAfter": 12667145
+    "FileSizeAfter": 13655015,
+    "Errors": [
+      "[/ppt/media/image43.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/David_Ortinau_Maddy_Montaquila_State_Of_MAUI.pptx",
     "FileSizeBefore": 29778449,
-    "FileSizeAfter": 14399054
+    "FileSizeAfter": 15421537,
+    "Errors": [
+      "[/ppt/media/image13.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/dotNETConf2022-keynote.pptx",
     "FileSizeBefore": 19670022,
-    "FileSizeAfter": 9486997
+    "FileSizeAfter": 12141345,
+    "Errors": [
+      "[/ppt/media/image18.png] Unsupported image crop L/T/R/B=-8334/-8334/-8334/-8334",
+      "[/ppt/media/image184.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image6.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Jonathan_Peppers_Peppers-Performance-Improvements-in-NET-MAUI.pptx",
     "FileSizeBefore": 17315963,
-    "FileSizeAfter": 12330822
+    "FileSizeAfter": 12323870
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Maira_Wenzel_Galloway_Wenzel_Using_dotnet_to_build_the_dotnet_website.pptx",
     "FileSizeBefore": 21840444,
-    "FileSizeAfter": 12358897
+    "FileSizeAfter": 13322156,
+    "Errors": [
+      "[/ppt/media/image39.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Marwa_El-Dafrawy_ElDafrawy_Teams_Backend_Services_powered_by_net_core.pptx",
     "FileSizeBefore": 17406157,
-    "FileSizeAfter": 11825630
+    "FileSizeAfter": 11819815
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Matt_Soucoup_Soucoup_Whirlwind_tour_Azure.pptx",
     "FileSizeBefore": 15458291,
-    "FileSizeAfter": 11313590
+    "FileSizeAfter": 11311776
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Melony_Qin_QIN_CAVALCANTE_.NET Conf22.pptx",
     "FileSizeBefore": 8974216,
-    "FileSizeAfter": 7732843
+    "FileSizeAfter": 7762522
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Michael_Hawker_Hawker_Accelerate_Your_WinUI3_App_with_the_Windows_Community_Toolkit.pptx",
     "FileSizeBefore": 18581924,
-    "FileSizeAfter": 12188331
+    "FileSizeAfter": 12225599
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Mike_Rousos_Gavrysh_Rousos_Southwick_Upgrading_From_Net_Framework_To_Net_7.pptx",
     "FileSizeBefore": 20066872,
-    "FileSizeAfter": 13844127
+    "FileSizeAfter": 13860821
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Sam_Spencer_Connew_Spencer_Using CoreWCF to unblock modernization of WCF apps.pptx",
     "FileSizeBefore": 15355670,
-    "FileSizeAfter": 11231668
+    "FileSizeAfter": 11230117
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Sebastien_Ros_Ros_Building_modern_high-performance_services_with_ASP.NET_Core_and_.NET_7.pptx",
     "FileSizeBefore": 15585088,
-    "FileSizeAfter": 11458823
+    "FileSizeAfter": 11458041
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Shane_Neuville_Shane_Neuville_Whats_new_in_NET_MAUI_for_Desktop_App_Development.pptx",
     "FileSizeBefore": 21326690,
-    "FileSizeAfter": 12388745,
+    "FileSizeAfter": 14034770,
     "Errors": [
-      "[/ppt/media/image15.png] Unsupported image crop L/T/R/B=0/0/-2/0"
+      "[/ppt/media/image14.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image15.png] Unsupported image crop L/T/R/B=0/0/-2/0",
+      "[/ppt/media/image16.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image18.gif] [NotSupportedException] Animated Gif images are not supported"
     ]
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Stephen_Halter_dotnet-conf-minimal-2022.pptx",
     "FileSizeBefore": 15335388,
-    "FileSizeAfter": 11211454
+    "FileSizeAfter": 11209760
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Stephen_Toub_Toub_Performance_Improvements_In_NET_7.pptx",
     "FileSizeBefore": 18028897,
-    "FileSizeAfter": 11849286
+    "FileSizeAfter": 11931423
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Steve_Sanderson_Sanderson_Build_an_Audio_Browser_app_with_Blazor.pptx",
     "FileSizeBefore": 15717085,
-    "FileSizeAfter": 11321485
+    "FileSizeAfter": 11320374
   },
   {
     "FileName": "dotNETConf/2022/MainEvent/Technical/Steve_Sanderson_Sanderson_Whats_new_for_Blazor_in_.NET_7.pptx",
     "FileSizeBefore": 15387053,
-    "FileSizeAfter": 11305870
+    "FileSizeAfter": 11304629
   },
   {
     "FileName": "dotNETConf/2023/Creative/DotNetConf-2023-Template.pptx",
     "FileSizeBefore": 12388456,
-    "FileSizeAfter": 8124089
+    "FileSizeAfter": 7947391
   },
   {
     "FileName": "dotNETConf/2023/Technical/.NET App modernization and cloud migration - Cross Platform Enterprise focus/.NET App modernization and cloud migration - Cross Platform Enterprise focus.pptx",
     "FileSizeBefore": 360692,
-    "FileSizeAfter": 304422
+    "FileSizeAfter": 316495
   },
   {
     "FileName": "dotNETConf/2023/Technical/.NET Configuration In Depth/DotNET Configuration In Depth.pptx",
     "FileSizeBefore": 13396258,
-    "FileSizeAfter": 1125363
+    "FileSizeAfter": 1127084
   },
   {
     "FileName": "dotNETConf/2023/Technical/.NET is the best backend for your JavaScript frontend/.NET is the best backend for your JavaScript frontend.pptx",
     "FileSizeBefore": 6742566,
-    "FileSizeAfter": 2484004
+    "FileSizeAfter": 2313056
   },
   {
     "FileName": "dotNETConf/2023/Technical/AI and .NET with Semantic Kernel/AI and .NET with Semantic Kernel.pptx",
     "FileSizeBefore": 8829494,
-    "FileSizeAfter": 2705798
+    "FileSizeAfter": 2715990
   },
   {
     "FileName": "dotNETConf/2023/Technical/All About C# Source Generators/All About C# Source Generators.pptx",
     "FileSizeBefore": 2090073,
-    "FileSizeAfter": 1850742
+    "FileSizeAfter": 1860813
   },
   {
     "FileName": "dotNETConf/2023/Technical/App Service the best place to host your .NET 8 Web Apps/App Service the best place to host your .NET 8 Web Apps.pptx",
     "FileSizeBefore": 9417625,
-    "FileSizeAfter": 6052322
+    "FileSizeAfter": 5868731
   },
   {
-    "FileName": "dotNETConf/2023/Technical/Azure API Center and ASP.NET Web API Integration - A Developer's Guide/Azure API Center and ASP.NET Web API Integration - A Developer's Guide.pptx",
+    "FileName": "dotNETConf/2023/Technical/Azure API Center and ASP.NET Web API Integration - A Developer\u0027s Guide/Azure API Center and ASP.NET Web API Integration - A Developer\u0027s Guide.pptx",
     "FileSizeBefore": 5173049,
-    "FileSizeAfter": 3914027
+    "FileSizeAfter": 3930695
   },
   {
     "FileName": "dotNETConf/2023/Technical/Best Practices for Cross-Platform .NET 8 Applications/Best Practices for Cross-Platform .NET 8 Applications.pptx",
     "FileSizeBefore": 3437077,
-    "FileSizeAfter": 1783318
+    "FileSizeAfter": 3068519,
+    "Errors": [
+      "[/ppt/media/image11.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image9.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2023/Technical/Build 3D Apps with .Net MAUI and Evergine/Build 3D Apps with .Net MAUI and Evergine.pptx",
     "FileSizeBefore": 21126906,
-    "FileSizeAfter": 15924686
+    "FileSizeAfter": 15936779
   },
   {
     "FileName": "dotNETConf/2023/Technical/Build an Azure OpenAI powered .NET 8 Chat Bot on your data from scratch/Build an Azure OpenAI powered .NET 8 Chat Bot on your data from scratch.pptx",
     "FileSizeBefore": 2294073,
-    "FileSizeAfter": 1820901
+    "FileSizeAfter": 1832993
   },
   {
     "FileName": "dotNETConf/2023/Technical/Build hybrid apps with .NET MAUI/HybridMAUIApps.pptx",
     "FileSizeBefore": 1300790,
-    "FileSizeAfter": 732979
+    "FileSizeAfter": 748718
   },
   {
     "FileName": "dotNETConf/2023/Technical/Building beautiful Blazor apps with Tailwind CSS/Building beautiful Blazor apps with Tailwind CSS.pptx",
     "FileSizeBefore": 2778070,
-    "FileSizeAfter": 2517963
+    "FileSizeAfter": 2521149
   },
   {
     "FileName": "dotNETConf/2023/Technical/Building Cloud Native apps with .NET 8/Building Cloud Native apps with .NET 8.pptx",
     "FileSizeBefore": 7729563,
-    "FileSizeAfter": 5479134
+    "FileSizeAfter": 5534064
   },
   {
     "FileName": "dotNETConf/2023/Technical/Building Generative AI Powered Bot with Teams Toolkit/Building Generative AI Powered Bot with Teams Toolkit.pptx",
     "FileSizeBefore": 10823003,
-    "FileSizeAfter": 6623134
+    "FileSizeAfter": 6445960
   },
   {
     "FileName": "dotNETConf/2023/Technical/Building Multi-Tenant ASP.NET Core Applications and ABP Framework/Building Multi-Tenant ASP.NET Core Applications and ABP Framework.pptx",
     "FileSizeBefore": 4889174,
-    "FileSizeAfter": 3891510
+    "FileSizeAfter": 3893547
   },
   {
     "FileName": "dotNETConf/2023/Technical/Building planet scale .NET apps with Azure Cosmos DB/Building planet scale .NET apps with Azure Cosmos DB.pptx",
     "FileSizeBefore": 3489231,
-    "FileSizeAfter": 3219723
+    "FileSizeAfter": 3231235
   },
   {
     "FileName": "dotNETConf/2023/Technical/Bye ASP.NET WebForm, Welcome Blazor- Transform your ASP.NET WebForm Chatbot in no time, and beyond/Bye ASP.NET WebForm, Welcome Blazor.pptx",
     "FileSizeBefore": 6550730,
-    "FileSizeAfter": 3939694
+    "FileSizeAfter": 3952410
   },
   {
     "FileName": "dotNETConf/2023/Technical/Clean Architecture with ASP.NET Core 8/Clean Architecture with ASP.NET Core 8.pptx",
     "FileSizeBefore": 1408258,
-    "FileSizeAfter": 1073113
+    "FileSizeAfter": 1088735
   },
   {
     "FileName": "dotNETConf/2023/Technical/COM Source Generation- An evolution of COM interop in .Net/COM Source Generation An Evolution of COM interop in .NET.pptx",
     "FileSizeBefore": 8841593,
-    "FileSizeAfter": 5432047
+    "FileSizeAfter": 5248550
   },
   {
     "FileName": "dotNETConf/2023/Technical/Community Toolkit Roundup/CommunityToolkitRoundup2023.pptx",
     "FileSizeBefore": 5149481,
-    "FileSizeAfter": 4538867
+    "FileSizeAfter": 4549619
   },
   {
     "FileName": "dotNETConf/2023/Technical/Concurrent Hosted Service in Net 8/Concurrent_Hosted_Services_In_.NET8.pptx",
     "FileSizeBefore": 5674624,
-    "FileSizeAfter": 5183232
+    "FileSizeAfter": 5188041
   },
   {
     "FileName": "dotNETConf/2023/Technical/CoreWCF - Its not just for modernizing old WCF apps/CoreWCF Its Not Just for Modernizing old WCF apps.pptx",
     "FileSizeBefore": 7974672,
-    "FileSizeAfter": 4559522
+    "FileSizeAfter": 4376248
   },
   {
-    "FileName": "dotNETConf/2023/Technical/CQRS with Event Sourcing using the “Critter Stack”/CQRS_with_Event_Sourcing_using_CritterStack.pptx",
+    "FileName": "dotNETConf/2023/Technical/CQRS with Event Sourcing using the \u201CCritter Stack\u201D/CQRS_with_Event_Sourcing_using_CritterStack.pptx",
     "FileSizeBefore": 4285318,
-    "FileSizeAfter": 3954763
+    "FileSizeAfter": 3964932
   },
   {
     "FileName": "dotNETConf/2023/Technical/Create an enterprise Copilot extension for Visual Studio Code through Semantic Kernel/Create_an_enterprise_Copilot_extension_for_VisualStudioCode_through_SemanticKernel.pptx",
     "FileSizeBefore": 3360479,
-    "FileSizeAfter": 2098409
+    "FileSizeAfter": 2175187
   },
   {
     "FileName": "dotNETConf/2023/Technical/Design UI agnostic cross-platform applications with .NET/Design UI agnostic cross-platform applications with .NET DanCiprianArdelean.pptx",
     "FileSizeBefore": 3029872,
-    "FileSizeAfter": 2774734
+    "FileSizeAfter": 2783776
   },
   {
     "FileName": "dotNETConf/2023/Technical/dotNETConf2023-keynote.pptx",
     "FileSizeBefore": 23450586,
-    "FileSizeAfter": 7857442,
+    "FileSizeAfter": 8360454,
     "Errors": [
+      "[/ppt/media/image118.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image23.png] Unsupported image crop L/T/R/B=12391/-5140/13826/0",
       "[/ppt/media/image91.png] Unsupported image crop L/T/R/B=-12161/15475/-12161/20359"
     ]
   },
   {
     "FileName": "dotNETConf/2023/Technical/Dynamic PGO/DynamicPGO .pptx",
     "FileSizeBefore": 8571405,
-    "FileSizeAfter": 6535349
+    "FileSizeAfter": 6642085
   },
   {
     "FileName": "dotNETConf/2023/Technical/EF Core database model first - take it to the next level with Power Tools CLI/EFCore_database_model_first_take_it_to_the_next_level_with_PowerToolsCLIPowerTools.pptx",
     "FileSizeBefore": 8616008,
-    "FileSizeAfter": 5222999
+    "FileSizeAfter": 5039771
   },
   {
     "FileName": "dotNETConf/2023/Technical/Everyday C# - A blend of modern and time tested features/DotNetConf-2023-Everyday-Csharp.pptx",
     "FileSizeBefore": 8662721,
-    "FileSizeAfter": 4509694
+    "FileSizeAfter": 4333249
   },
   {
-    "FileName": "dotNETConf/2023/Technical/Experimental C# Interceptors AOT & Performance for free/Experimental_CSharp_Interceptors_AOT_and_Performance_for_free.pptx",
+    "FileName": "dotNETConf/2023/Technical/Experimental C# Interceptors AOT \u0026 Performance for free/Experimental_CSharp_Interceptors_AOT_and_Performance_for_free.pptx",
     "FileSizeBefore": 1973095,
-    "FileSizeAfter": 1794531
+    "FileSizeAfter": 1795491
   },
   {
     "FileName": "dotNETConf/2023/Technical/From databases to API in Azure/From databases to API an efficient solution both on-premises and in Azure.pptx",
     "FileSizeBefore": 6879437,
-    "FileSizeAfter": 6265094
+    "FileSizeAfter": 6282229
   },
   {
     "FileName": "dotNETConf/2023/Technical/From Zero to Hero -Quickly Migrate Web Apps with Azure App Service/From Zero to Hero Quickly Migrate Web Apps with Azure App Service.pptx",
     "FileSizeBefore": 7808240,
-    "FileSizeAfter": 7349769
+    "FileSizeAfter": 7363064
   },
   {
     "FileName": "dotNETConf/2023/Technical/From Zero to Million - How Amateur Developers and Infrastructure Engineers Built a Million-Dollar App/From Zero to Million.pptx",
     "FileSizeBefore": 18364373,
-    "FileSizeAfter": 13493766
+    "FileSizeAfter": 14923899,
+    "Errors": [
+      "[/ppt/media/image34.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
   },
   {
     "FileName": "dotNETConf/2023/Technical/Full stack web UI with Blazor in .NET 8/Full stack web UI with Blazor in .NET 8.pptx",
     "FileSizeBefore": 17349757,
-    "FileSizeAfter": 7848121
+    "FileSizeAfter": 7498600
   },
   {
     "FileName": "dotNETConf/2023/Technical/Generative AI for the .NET Developer/Generative AI for the .NET Developer.pptx",
     "FileSizeBefore": 7839472,
-    "FileSizeAfter": 6611892
+    "FileSizeAfter": 6639528
   },
   {
     "FileName": "dotNETConf/2023/Technical/Hardware Intrinsics in .NET/Hardware-Intrinsics-in-dotnet.pptx",
     "FileSizeBefore": 7829344,
-    "FileSizeAfter": 4436801
+    "FileSizeAfter": 4252843
   },
   {
     "FileName": "dotNETConf/2023/Technical/How to Achieve Optimistic Updates with Blazor and EF Core/How to Achieve Optimistic Updates with Blazor and EF Core.pptx",
     "FileSizeBefore": 6733087,
-    "FileSizeAfter": 6134420,
+    "FileSizeAfter": 6146635,
     "Errors": [
-      "[/ppt/media/image13.tiff] [NotSupportedException] Unsupported image format (Unimplemented)"
+      "[/ppt/media/image13.tiff] [NotSupportedException] Unsupported image format (InvalidInput)"
     ]
   },
   {
     "FileName": "dotNETConf/2023/Technical/How to build a story generator application for children with .NET MAUI and Microsoft Azure/How to build a story generator application for children with .NET MAUI and Microsoft Azure.pptx",
     "FileSizeBefore": 9140724,
-    "FileSizeAfter": 5412315
+    "FileSizeAfter": 5392285
   },
   {
     "FileName": "dotNETConf/2023/Technical/Improve your ASP.NET core web app performance using Azure Cache for Redis/Improve your ASP.NET core web app performance using Azure Cache for Redis.pptx",
     "FileSizeBefore": 2316324,
-    "FileSizeAfter": 1067054
+    "FileSizeAfter": 1073235
   },
   {
     "FileName": "dotNETConf/2023/Technical/Improving your application telemetry using .NET 8 and Open Telemetry/Improving your application telemetry using .NET 8 and Open Telemetry.pptx",
     "FileSizeBefore": 4534304,
-    "FileSizeAfter": 4371545
+    "FileSizeAfter": 4385078
   },
   {
     "FileName": "dotNETConf/2023/Technical/Integrating Blazor with existing .NET web apps/Integrating Blazor with existing .NET web apps.pptx",
     "FileSizeBefore": 20308544,
-    "FileSizeAfter": 11942778
+    "FileSizeAfter": 11838218
   },
   {
     "FileName": "dotNETConf/2023/Technical/Introducing project Kiota a client generator for OpenAPI/Introducing project Kiota a client generator for OpenAPI.pptx",
     "FileSizeBefore": 5039310,
-    "FileSizeAfter": 4570057
+    "FileSizeAfter": 4574244
   },
   {
-    "FileName": "dotNETConf/2023/Technical/It's C# All The Way Down! Using .NET for home automation with IoT devices/Its C# All the Way Down! Using .NET for home automation with IoT devices.pptx",
+    "FileName": "dotNETConf/2023/Technical/It\u0027s C# All The Way Down! Using .NET for home automation with IoT devices/Its C# All the Way Down! Using .NET for home automation with IoT devices.pptx",
     "FileSizeBefore": 3673683,
-    "FileSizeAfter": 3067978
+    "FileSizeAfter": 3090343
   },
   {
     "FileName": "dotNETConf/2023/Technical/Learn how to improve .NET application performance, leveraging Azure Code Optimizations/Learn how to improve .NET application performance leveraging Azure Code Optimizations.pptx",
     "FileSizeBefore": 5283681,
-    "FileSizeAfter": 4901929
+    "FileSizeAfter": 4905209
   },
   {
     "FileName": "dotNETConf/2023/Technical/Lessons from a data science startup using F# and dotnet in a developing country/Lessons from a data science startup using F# and dotnet in a developing country.pptx",
     "FileSizeBefore": 4590653,
-    "FileSizeAfter": 662545
+    "FileSizeAfter": 484974
   },
   {
-    "FileName": "dotNETConf/2023/Technical/Let’s catch up with C#! Exciting new features in C# 9, 10, 11 and 12!/Let’s catch up with C#! Exciting new features in C# 9, 10, 11 and 12.pptx",
+    "FileName": "dotNETConf/2023/Technical/Let\u2019s catch up with C#! Exciting new features in C# 9, 10, 11 and 12!/Let\u2019s catch up with C#! Exciting new features in C# 9, 10, 11 and 12.pptx",
     "FileSizeBefore": 6533780,
-    "FileSizeAfter": 6073480
+    "FileSizeAfter": 6078194
   },
   {
     "FileName": "dotNETConf/2023/Technical/Make a template for your template/Make a Template for Your Template.pptx",
     "FileSizeBefore": 1091334,
-    "FileSizeAfter": 785087
+    "FileSizeAfter": 787586
   },
   {
     "FileName": "dotNETConf/2023/Technical/Migrating .NET applications to Azure/Migrating .NET applications to Azure - Gavrysh, Rousos.pptx",
     "FileSizeBefore": 2689301,
-    "FileSizeAfter": 1028121
+    "FileSizeAfter": 1030311
   },
   {
     "FileName": "dotNETConf/2023/Technical/Packing light with VS Code and the C# Dev Kit/Packing light with VS Code and the C# Dev Kit.pptx",
     "FileSizeBefore": 5006855,
-    "FileSizeAfter": 2894137
+    "FileSizeAfter": 2895957
   },
   {
     "FileName": "dotNETConf/2023/Technical/Performance Improvements in .NET 8, ASP.NET Core, and .NET MAUI/Performance Improvements in .NET 8, ASP.NET Core, and .NET MAUI.pptx",
     "FileSizeBefore": 4126867,
-    "FileSizeAfter": 3614296
+    "FileSizeAfter": 3624415
   },
   {
     "FileName": "dotNETConf/2023/Technical/Tiny, fast ASP.NET Core APIs with native AOT/Tiny, fast ASP.NET Core APIs with native AOT.pptx",
     "FileSizeBefore": 9935038,
-    "FileSizeAfter": 5781532
+    "FileSizeAfter": 5605078
   },
   {
     "FileName": "dotNETConf/2023/Technical/Visual Studio Updates for .NET Devs/Visual Studio Updates for .NET Devs.pptx",
     "FileSizeBefore": 25275717,
-    "FileSizeAfter": 10793429,
+    "FileSizeAfter": 19029697,
     "Errors": [
       "[/ppt/media/image102.png] Unsupported image crop L/T/R/B=0/0/-3/-27",
+      "[/ppt/media/image28.gif] [NotSupportedException] Animated Gif images are not supported",
       "[/ppt/media/image38.png] Unsupported image crop L/T/R/B=-5272/0/0/0",
+      "[/ppt/media/image57.gif] [NotSupportedException] Animated Gif images are not supported",
       "[/ppt/media/image76.png] Unsupported image crop L/T/R/B=0/0/-1438/0"
     ]
   },
   {
-    "FileName": "dotNETConf/2023/Technical/What's new in System.Text.Json/What's new in System.Text.Json.pptx",
+    "FileName": "dotNETConf/2023/Technical/What\u0027s new in System.Text.Json/What\u0027s new in System.Text.Json.pptx",
     "FileSizeBefore": 6972910,
-    "FileSizeAfter": 4422182
+    "FileSizeAfter": 4445478
   },
   {
-    "FileName": "dotNETConf/2023/Technical/What's new with WinForms/What's new with WinForms.pptx",
+    "FileName": "dotNETConf/2023/Technical/What\u0027s new with WinForms/What\u0027s new with WinForms.pptx",
     "FileSizeBefore": 10580921,
-    "FileSizeAfter": 4417884
+    "FileSizeAfter": 9287373,
+    "Errors": [
+      "[/ppt/media/image10.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image11.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image12.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image13.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image9.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2001/BillG Review 2001.ppt.pptx",
+    "FileSizeBefore": 143668,
+    "FileSizeAfter": 149333
   },
   {
     "FileName": "dsyme-fsharp/2007-03-23-epfl-apats/apats-epfl.pptx",
@@ -1864,6 +1984,42 @@
     "FileSizeAfter": 1640316
   },
   {
+    "FileName": "dsyme-fsharp/2007/2007-03-23-epfl-apats/apats-epfl.pptx",
+    "FileSizeBefore": 155276,
+    "FileSizeAfter": 131480
+  },
+  {
+    "FileName": "dsyme-fsharp/2007/2007-07-06-dublin/APGAdCenter.pptx",
+    "FileSizeBefore": 1457603,
+    "FileSizeAfter": 997352,
+    "Errors": [
+      "[/ppt/media/image8.png] Unsupported image crop L/T/R/B=-849/-21872/-849/-21872"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2007/2007-07-06-dublin/fsharp-at-dublin.pptx",
+    "FileSizeBefore": 2514702,
+    "FileSizeAfter": 1274662,
+    "Errors": [
+      "[/ppt/media/image16.png] Unsupported image crop L/T/R/B=-849/-21872/-849/-21872"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2007/2007-09-18-nextgen/fsharp-v2.pptx",
+    "FileSizeBefore": 2004288,
+    "FileSizeAfter": 1167154
+  },
+  {
+    "FileName": "dsyme-fsharp/2007/2007-10-01-icfp/apats-icfp-v3.pptx",
+    "FileSizeBefore": 149800,
+    "FileSizeAfter": 125835
+  },
+  {
+    "FileName": "dsyme-fsharp/2007/2007-11-09-teched/TLA405_Parallel and Asynchronous Functional Programming on NET with FSharp-v4.pptx",
+    "FileSizeBefore": 1994248,
+    "FileSizeAfter": 1511133
+  },
+  {
     "FileName": "dsyme-fsharp/2008-01-leon-bambrick/fsharp_leonb.pptx",
     "FileSizeBefore": 2881539,
     "FileSizeAfter": 718617
@@ -1882,6 +2038,26 @@
     "FileName": "dsyme-fsharp/2008-06-18-wg28/talk-v4.pptx",
     "FileSizeBefore": 302106,
     "FileSizeAfter": 238617
+  },
+  {
+    "FileName": "dsyme-fsharp/2008/2008-01-leon-bambrick/fsharp_leonb.pptx",
+    "FileSizeBefore": 2881539,
+    "FileSizeAfter": 667825
+  },
+  {
+    "FileName": "dsyme-fsharp/2008/2008-05-28-jaoo-brisbane/FSharp Async Parallel.pptx",
+    "FileSizeBefore": 427272,
+    "FileSizeAfter": 292193
+  },
+  {
+    "FileName": "dsyme-fsharp/2008/2008-05-28-jaoo-brisbane/FSharp Intro v2 redist.pptx",
+    "FileSizeBefore": 1084996,
+    "FileSizeAfter": 814755
+  },
+  {
+    "FileName": "dsyme-fsharp/2008/2008-06-18-wg28/talk-v4.pptx",
+    "FileSizeBefore": 302106,
+    "FileSizeAfter": 200362
   },
   {
     "FileName": "dsyme-fsharp/2009-03-24-chalmers/FSharp Impromptu.pptx",
@@ -1934,6 +2110,61 @@
     "FileName": "dsyme-fsharp/2009-11-18-edinburgh/FSharp-DL.pptx",
     "FileSizeBefore": 2053302,
     "FileSizeAfter": 966801,
+    "Errors": [
+      "[/ppt/media/image10.png] Unsupported image crop L/T/R/B=0/0/0/-26666"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2009/2009-03-24-chalmers/FSharp Impromptu.pptx",
+    "FileSizeBefore": 1554201,
+    "FileSizeAfter": 841519,
+    "Errors": [
+      "[/ppt/media/image6.png] Unsupported image crop L/T/R/B=0/0/0/-26666"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2009/2009-03-24-sdc2009/FSharp Intro v1.pptx",
+    "FileSizeBefore": 2120087,
+    "FileSizeAfter": 1113610,
+    "Errors": [
+      "[/ppt/media/image6.png] Unsupported image crop L/T/R/B=0/0/0/-26666"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2009/2009-03-25-aarhus/FSharp Overview.pptx",
+    "FileSizeBefore": 2175338,
+    "FileSizeAfter": 1204854,
+    "Errors": [
+      "[/ppt/media/image5.png] Unsupported image crop L/T/R/B=0/0/0/-26666"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2009/2009-03-25-mdcc/FSharp Intro v1.pptx",
+    "FileSizeBefore": 2113776,
+    "FileSizeAfter": 1108145,
+    "Errors": [
+      "[/ppt/media/image6.png] Unsupported image crop L/T/R/B=0/0/0/-26666"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2009/2009-03-28-york/FSharp-LOP-v2.pptx",
+    "FileSizeBefore": 1663680,
+    "FileSizeAfter": 1073746
+  },
+  {
+    "FileName": "dsyme-fsharp/2009/2009-10-05-jaoo-session/FSharp Intro redist.pptx",
+    "FileSizeBefore": 765184,
+    "FileSizeAfter": 449451
+  },
+  {
+    "FileName": "dsyme-fsharp/2009/2009-11-11-teched-europe/DEV306_TechEd09_Europe-given-redist.pptx",
+    "FileSizeBefore": 736641,
+    "FileSizeAfter": 473881
+  },
+  {
+    "FileName": "dsyme-fsharp/2009/2009-11-18-edinburgh/FSharp-DL.pptx",
+    "FileSizeBefore": 2053302,
+    "FileSizeAfter": 899685,
     "Errors": [
       "[/ppt/media/image10.png] Unsupported image crop L/T/R/B=0/0/0/-26666"
     ]
@@ -2010,6 +2241,77 @@
     "FileSizeAfter": 7479430
   },
   {
+    "FileName": "dsyme-fsharp/2010/2010-01-26-berkeley/FSharp-berkeley-redist.pptx",
+    "FileSizeBefore": 518970,
+    "FileSizeAfter": 307583
+  },
+  {
+    "FileName": "dsyme-fsharp/2010/2010-02-24-imperial/FSharp-imperial-redist.pptx",
+    "FileSizeBefore": 886399,
+    "FileSizeAfter": 460650
+  },
+  {
+    "FileName": "dsyme-fsharp/2010/2010-03-04-csharp-design/EST-Intro.pptx",
+    "FileSizeBefore": 291783,
+    "FileSizeAfter": 247079
+  },
+  {
+    "FileName": "dsyme-fsharp/2010/2010-03-10-qcon-london/FSharp-qcon-redist.pptx",
+    "FileSizeBefore": 2126841,
+    "FileSizeAfter": 706609
+  },
+  {
+    "FileName": "dsyme-fsharp/2010/2010-03-17-sdc-sweden/FSharp-sdc.pptx",
+    "FileSizeBefore": 2153077,
+    "FileSizeAfter": 966620
+  },
+  {
+    "FileName": "dsyme-fsharp/2010/2010-06-07-msrc-tab-async/AsyncRecap-v3.pptx",
+    "FileSizeBefore": 2739821,
+    "FileSizeAfter": 852183
+  },
+  {
+    "FileName": "dsyme-fsharp/2010/2010-06-10-erlang-factory/FSharp-ef.pptx",
+    "FileSizeBefore": 1928149,
+    "FileSizeAfter": 718162
+  },
+  {
+    "FileName": "dsyme-fsharp/2010/2010-06-21-lqg/FSharp-lqg.pptx",
+    "FileSizeBefore": 2200670,
+    "FileSizeAfter": 785369
+  },
+  {
+    "FileName": "dsyme-fsharp/2010/2010-09-09-meetup/FSharp-meetup-2010-redist.pptx",
+    "FileSizeBefore": 4087384,
+    "FileSizeAfter": 1716155
+  },
+  {
+    "FileName": "dsyme-fsharp/2010/2010-10-20-splash/FSharp-splash-redist.pptx",
+    "FileSizeBefore": 3566321,
+    "FileSizeAfter": 1150081
+  },
+  {
+    "FileName": "dsyme-fsharp/2010/2010-10-29-pdc10/PDC_FT_55_Syme_TypeProviders-v2.pptx",
+    "FileSizeBefore": 5085649,
+    "FileSizeAfter": 2254031,
+    "Errors": [
+      "[/ppt/media/image13.png] Unsupported image crop L/T/R/B=0/9382/-6081/38738"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2010/2010-10-29-pdc10/type-providers-one-minute.pptx",
+    "FileSizeBefore": 3779702,
+    "FileSizeAfter": 1790348,
+    "Errors": [
+      "[/ppt/media/image12.png] Unsupported image crop L/T/R/B=0/9382/-6081/38738"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2010/2010-11-09-berlin/DEV304_Syme.pptx",
+    "FileSizeBefore": 9354449,
+    "FileSizeAfter": 6807350
+  },
+  {
     "FileName": "dsyme-fsharp/2011-01-25-padl-async/Async-v3.pptx",
     "FileSizeBefore": 7062852,
     "FileSizeAfter": 1872121
@@ -2056,6 +2358,57 @@
     "FileName": "dsyme-fsharp/2011-11-15-dutch-ict/dutch-ict-v2.pptx",
     "FileSizeBefore": 4168627,
     "FileSizeAfter": 2214054,
+    "Errors": [
+      "[/ppt/media/image23.png] Unsupported image crop L/T/R/B=0/9382/-6081/38738"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2011/2011-01-25-padl-async/Async-v3.pptx",
+    "FileSizeBefore": 7062852,
+    "FileSizeAfter": 1416998
+  },
+  {
+    "FileName": "dsyme-fsharp/2011/2011-03-10-sigcse/fsharp-sigcse.pptx",
+    "FileSizeBefore": 3395905,
+    "FileSizeAfter": 244098
+  },
+  {
+    "FileName": "dsyme-fsharp/2011/2011-03-29-techdays-sweden/fsharp-techdays-sweden-don-dsyme-redist.pptx",
+    "FileSizeBefore": 8803045,
+    "FileSizeAfter": 6464730
+  },
+  {
+    "FileName": "dsyme-fsharp/2011/2011-06-28-ucl-algo/fsharp-ucl-algo-redist-v2.pptx",
+    "FileSizeBefore": 4503099,
+    "FileSizeAfter": 2557479
+  },
+  {
+    "FileName": "dsyme-fsharp/2011/2011-08-20-jackhu/DEV217.pptx",
+    "FileSizeBefore": 8317344,
+    "FileSizeAfter": 4274906,
+    "Errors": [
+      "[/ppt/embeddings/Microsoft_Excel_Worksheet1.xlsx] Unsupported embedding type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2011/2011-09-15-build/SAC-904T_Syme.pptx",
+    "FileSizeBefore": 2885593,
+    "FileSizeAfter": 1196827
+  },
+  {
+    "FileName": "dsyme-fsharp/2011/2011-10-14-fpday/fsharp-fpday-4.pptx",
+    "FileSizeBefore": 3704987,
+    "FileSizeAfter": 2095888
+  },
+  {
+    "FileName": "dsyme-fsharp/2011/2011-10-25-iswc/iswc-v1.pptx",
+    "FileSizeBefore": 2909145,
+    "FileSizeAfter": 1954897
+  },
+  {
+    "FileName": "dsyme-fsharp/2011/2011-11-15-dutch-ict/dutch-ict-v2.pptx",
+    "FileSizeBefore": 4168627,
+    "FileSizeAfter": 2114258,
     "Errors": [
       "[/ppt/media/image23.png] Unsupported image crop L/T/R/B=0/9382/-6081/38738"
     ]
@@ -2134,6 +2487,81 @@
     "FileName": "dsyme-fsharp/2012-11-16-google/fsharp-3.0-information-rich.pptx",
     "FileSizeBefore": 8670463,
     "FileSizeAfter": 7209730
+  },
+  {
+    "FileName": "dsyme-fsharp/2012/2012-03-23-nicta/nicta-v4-redist.pptx",
+    "FileSizeBefore": 6128062,
+    "FileSizeAfter": 5010818
+  },
+  {
+    "FileName": "dsyme-fsharp/2012/2012-04-22-quant-workshop/fp-success-v2-redist.pptx",
+    "FileSizeBefore": 6800604,
+    "FileSizeAfter": 4806007
+  },
+  {
+    "FileName": "dsyme-fsharp/2012/2012-05-03-inf-rich-workshop/inf-rich-workshop-dsyme-redist.pptx",
+    "FileSizeBefore": 5528816,
+    "FileSizeAfter": 4711391
+  },
+  {
+    "FileName": "dsyme-fsharp/2012/2012-05-28-net-tutorials/fp-success-v3.pptx",
+    "FileSizeBefore": 8363180,
+    "FileSizeAfter": 6225118
+  },
+  {
+    "FileName": "dsyme-fsharp/2012/2012-06-05-new-york/fp-success-v3-redist.pptx",
+    "FileSizeBefore": 7668394,
+    "FileSizeAfter": 5061805
+  },
+  {
+    "FileName": "dsyme-fsharp/2012/2012-06-26-screencasts/screencast-2.pptx",
+    "FileSizeBefore": 5302888,
+    "FileSizeAfter": 4400450
+  },
+  {
+    "FileName": "dsyme-fsharp/2012/2012-06-28-pisa/fp-success-v3-redist.pptx",
+    "FileSizeBefore": 8791968,
+    "FileSizeAfter": 6665298
+  },
+  {
+    "FileName": "dsyme-fsharp/2012/2012-07-16-faculty-summit/slides-v1.pptx",
+    "FileSizeBefore": 6272979,
+    "FileSizeAfter": 5123584
+  },
+  {
+    "FileName": "dsyme-fsharp/2012/2012-10-02-sap-research/sap-v2-redist.pptx",
+    "FileSizeBefore": 6401651,
+    "FileSizeAfter": 5114221
+  },
+  {
+    "FileName": "dsyme-fsharp/2012/2012-10-18-boston-fsug/slides-v1.pptx",
+    "FileSizeBefore": 5527476,
+    "FileSizeAfter": 4723189
+  },
+  {
+    "FileName": "dsyme-fsharp/2012/2012-10-18-monkeyspace/fsharp-3.0-information-rich.pptx",
+    "FileSizeBefore": 8811811,
+    "FileSizeAfter": 7017734
+  },
+  {
+    "FileName": "dsyme-fsharp/2012/2012-11-01-prog-fsharp/fp-success-v3.pptx",
+    "FileSizeBefore": 7149934,
+    "FileSizeAfter": 5003679
+  },
+  {
+    "FileName": "dsyme-fsharp/2012/2012-11-13-msr-svc/slides-v1.pptx",
+    "FileSizeBefore": 5527476,
+    "FileSizeAfter": 4723189
+  },
+  {
+    "FileName": "dsyme-fsharp/2012/2012-11-15-facebook/fsharp-3.0-information-rich.pptx",
+    "FileSizeBefore": 8681708,
+    "FileSizeAfter": 6991898
+  },
+  {
+    "FileName": "dsyme-fsharp/2012/2012-11-16-google/fsharp-3.0-information-rich.pptx",
+    "FileSizeBefore": 8670463,
+    "FileSizeAfter": 6988006
   },
   {
     "FileName": "dsyme-fsharp/2013-01-22-ddfp/themes-and-meditations.pptx",
@@ -2216,6 +2644,86 @@
     "FileSizeAfter": 7720190
   },
   {
+    "FileName": "dsyme-fsharp/2013/2013-01-22-ddfp/themes-and-meditations.pptx",
+    "FileSizeBefore": 5408476,
+    "FileSizeAfter": 4707805
+  },
+  {
+    "FileName": "dsyme-fsharp/2013/2013-03-15-fp-exchange/fsharp-open-source-world-given.pptx",
+    "FileSizeBefore": 10088853,
+    "FileSizeAfter": 7952391
+  },
+  {
+    "FileName": "dsyme-fsharp/2013/2013-04-13-data-hackathon/fsharp-data-science-given.pptx",
+    "FileSizeBefore": 9786378,
+    "FileSizeAfter": 7691999
+  },
+  {
+    "FileName": "dsyme-fsharp/2013/2013-04-13-data-hackathon/fsharp-data-science-redist.pptx",
+    "FileSizeBefore": 9782131,
+    "FileSizeAfter": 7686923
+  },
+  {
+    "FileName": "dsyme-fsharp/2013/2013-05-15-ucam-seminar/ucam-strongly-typed-scalable-information.pptx",
+    "FileSizeBefore": 10847797,
+    "FileSizeAfter": 8819352
+  },
+  {
+    "FileName": "dsyme-fsharp/2013/2013-06-12-ndc-oslo/fp-success-v3.pptx",
+    "FileSizeBefore": 12534114,
+    "FileSizeAfter": 10032097
+  },
+  {
+    "FileName": "dsyme-fsharp/2013/2013-06-12-ndc-oslo/fsharp-open-source-world-given.pptx",
+    "FileSizeBefore": 10088853,
+    "FileSizeAfter": 7952391
+  },
+  {
+    "FileName": "dsyme-fsharp/2013/2013-09-18-nyc-tutorials/fsharp-compiler-tutorial.pptx",
+    "FileSizeBefore": 2041827,
+    "FileSizeAfter": 1922193
+  },
+  {
+    "FileName": "dsyme-fsharp/2013/2013-09-18-nyc-tutorials/fsharp-open-source-world.pptx",
+    "FileSizeBefore": 10497668,
+    "FileSizeAfter": 8281259
+  },
+  {
+    "FileName": "dsyme-fsharp/2013/2013-09-22-ml-workshop/fsharp-open-source-world.pptx",
+    "FileSizeBefore": 9943230,
+    "FileSizeAfter": 7990563
+  },
+  {
+    "FileName": "dsyme-fsharp/2013/2013-10-16-wg28/wg28-strongly-typed-scalable-information-given.pptx",
+    "FileSizeBefore": 4011440,
+    "FileSizeAfter": 2865684
+  },
+  {
+    "FileName": "dsyme-fsharp/2013/2013-10-16-wg28/wg28-strongly-typed-scalable-information.pptx",
+    "FileSizeBefore": 10903424,
+    "FileSizeAfter": 8867935
+  },
+  {
+    "FileName": "dsyme-fsharp/2013/2013-11-25-fsharp-in-finance/fp-success-v4-redist.pptx",
+    "FileSizeBefore": 7873384,
+    "FileSizeAfter": 6099228
+  },
+  {
+    "FileName": "dsyme-fsharp/2013/2013-11-25-fsharp-in-finance/fp-success-v4.pptx",
+    "FileSizeBefore": 8562783,
+    "FileSizeAfter": 6306947
+  },
+  {
+    "FileName": "dsyme-fsharp/2013/2013-12-04-ndclondon/data-type-providers-fsharp.pptx",
+    "FileSizeBefore": 12315191,
+    "FileSizeAfter": 9563114
+  },
+  {
+    "FileName": "dsyme-fsharp/2013/2013-12-11-fsharp-in-finance/fp-success-v4-redist.pptx",
+    "FileSizeBefore": 9874133,
+    "FileSizeAfter": 6626215
+  },
+  {
     "FileName": "dsyme-fsharp/2014-01-29-ucl/finance-data-v2-redist.pptx",
     "FileSizeBefore": 12220054,
     "FileSizeAfter": 9651257
@@ -2279,6 +2787,71 @@
     "FileName": "dsyme-fsharp/2014-12-01-codemesh/fsharp-relaxation.pptx",
     "FileSizeBefore": 12570532,
     "FileSizeAfter": 11183332
+  },
+  {
+    "FileName": "dsyme-fsharp/2014/2014-01-29-ucl/finance-data-v2-redist.pptx",
+    "FileSizeBefore": 12220054,
+    "FileSizeAfter": 8955711
+  },
+  {
+    "FileName": "dsyme-fsharp/2014/2014-01-29-ucl/finance-data-v2.pptx",
+    "FileSizeBefore": 14750484,
+    "FileSizeAfter": 10118143
+  },
+  {
+    "FileName": "dsyme-fsharp/2014/2014-03-18-royalh/rh-strongly-typed-scalable-information-v2.pptx",
+    "FileSizeBefore": 6830211,
+    "FileSizeAfter": 4139700
+  },
+  {
+    "FileName": "dsyme-fsharp/2014/2014-03-18-royalh/rh-strongly-typed-scalable-information.pptx",
+    "FileSizeBefore": 12620420,
+    "FileSizeAfter": 9028714
+  },
+  {
+    "FileName": "dsyme-fsharp/2014/2014-03-23-ucl-fp-workshop/workshop-fp-v1-redist.pptx",
+    "FileSizeBefore": 9776681,
+    "FileSizeAfter": 8542935
+  },
+  {
+    "FileName": "dsyme-fsharp/2014/2014-03-23-ucl-fp-workshop/workshop-fp-v1.pptx",
+    "FileSizeBefore": 9779735,
+    "FileSizeAfter": 8545987
+  },
+  {
+    "FileName": "dsyme-fsharp/2014/2014-03-28-CIFEr/finance-data-v2-redist.pptx",
+    "FileSizeBefore": 14949605,
+    "FileSizeAfter": 10319963
+  },
+  {
+    "FileName": "dsyme-fsharp/2014/2014-03-28-CIFEr/finance-data-v2.pptx",
+    "FileSizeBefore": 16236340,
+    "FileSizeAfter": 11352878
+  },
+  {
+    "FileName": "dsyme-fsharp/2014/2014-04-29-copenhagen/fp-success-v4-given.pptx",
+    "FileSizeBefore": 11653074,
+    "FileSizeAfter": 7067705
+  },
+  {
+    "FileName": "dsyme-fsharp/2014/2014-04-29-copenhagen/fp-success-v4.pptx",
+    "FileSizeBefore": 11660793,
+    "FileSizeAfter": 7075411
+  },
+  {
+    "FileName": "dsyme-fsharp/2014/2014-07-09-iverson/iverson-strongly-typed-scalable-information-v2.pptx",
+    "FileSizeBefore": 12368169,
+    "FileSizeAfter": 9641120
+  },
+  {
+    "FileName": "dsyme-fsharp/2014/2014-11-25-cph-campus-days/fsharp-magic-v1.pptx",
+    "FileSizeBefore": 13354132,
+    "FileSizeAfter": 11039883
+  },
+  {
+    "FileName": "dsyme-fsharp/2014/2014-12-01-codemesh/fsharp-relaxation.pptx",
+    "FileSizeBefore": 12570532,
+    "FileSizeAfter": 11148768
   },
   {
     "FileName": "dsyme-fsharp/2015-01-06-sydney/fsharp-relaxation.pptx",
@@ -2346,6 +2919,71 @@
     "FileSizeAfter": 12088240
   },
   {
+    "FileName": "dsyme-fsharp/2015/2015-01-06-sydney/fsharp-relaxation.pptx",
+    "FileSizeBefore": 12570532,
+    "FileSizeAfter": 11148768
+  },
+  {
+    "FileName": "dsyme-fsharp/2015/2015-03-11-scale/fsharp-scale-out.pptx",
+    "FileSizeBefore": 8811834,
+    "FileSizeAfter": 8499641
+  },
+  {
+    "FileName": "dsyme-fsharp/2015/2015-03-13-thessolonika/fp-success-v4-given.pptx",
+    "FileSizeBefore": 6379900,
+    "FileSizeAfter": 5748313
+  },
+  {
+    "FileName": "dsyme-fsharp/2015/2015-03-18-dotnetconf/fsharp-data-nirvana.pptx",
+    "FileSizeBefore": 8803962,
+    "FileSizeAfter": 8541503
+  },
+  {
+    "FileName": "dsyme-fsharp/2015/2015-03-25-azure-net-sdk/fsharp-scale-out.pptx",
+    "FileSizeBefore": 8816465,
+    "FileSizeAfter": 8504249
+  },
+  {
+    "FileName": "dsyme-fsharp/2015/2015-03-26-fsharp-meetup-redmond/fsharp.pptx",
+    "FileSizeBefore": 8901000,
+    "FileSizeAfter": 8576171
+  },
+  {
+    "FileName": "dsyme-fsharp/2015/2015-04-12-plang-workshop/fsharp-relaxation-trim-given.pptx",
+    "FileSizeBefore": 14454745,
+    "FileSizeAfter": 12316392
+  },
+  {
+    "FileName": "dsyme-fsharp/2015/2015-06-19-keynote/fsharp-relaxation-given.pptx",
+    "FileSizeBefore": 8204485,
+    "FileSizeAfter": 6802856
+  },
+  {
+    "FileName": "dsyme-fsharp/2015/2015-06-22-pisa-seminar/fsharp-relaxation-given.pptx",
+    "FileSizeBefore": 8203820,
+    "FileSizeAfter": 6802187
+  },
+  {
+    "FileName": "dsyme-fsharp/2015/2015-07-08-summer-school/summer-school-1.pptx",
+    "FileSizeBefore": 12093165,
+    "FileSizeAfter": 11365338
+  },
+  {
+    "FileName": "dsyme-fsharp/2015/2015-07-08-summer-school/summer-school-2.pptx",
+    "FileSizeBefore": 8722561,
+    "FileSizeAfter": 8524267
+  },
+  {
+    "FileName": "dsyme-fsharp/2015/2015-07-22-prez/azure-programmability-thoughts-given.pptx",
+    "FileSizeBefore": 9926544,
+    "FileSizeAfter": 8934319
+  },
+  {
+    "FileName": "dsyme-fsharp/2015/2015-11-11-future-decoded/fsharp-community-cloud-v3.pptx",
+    "FileSizeBefore": 16772724,
+    "FileSizeAfter": 12076950
+  },
+  {
     "FileName": "dsyme-fsharp/2016-01-14-ndclondon/fsharp-community-cloud-v3.pptx",
     "FileSizeBefore": 17662180,
     "FileSizeAfter": 12317019
@@ -2369,9 +3007,40 @@
     ]
   },
   {
+    "FileName": "dsyme-fsharp/2016/2016-01-14-ndclondon/fsharp-community-cloud-v3.pptx",
+    "FileSizeBefore": 17662180,
+    "FileSizeAfter": 12290282
+  },
+  {
+    "FileName": "dsyme-fsharp/2016/2016-03-04-fsharpconf/fsharpconf-intro-mini.pptx",
+    "FileSizeBefore": 9970020,
+    "FileSizeAfter": 8793575
+  },
+  {
+    "FileName": "dsyme-fsharp/2016/2016-07-11-fringe/fsharp-relaxation-given.pptx",
+    "FileSizeBefore": 19646522,
+    "FileSizeAfter": 12735773,
+    "Errors": [
+      "[/ppt/media/image31.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2016/2016-12-11-ctos/data-programming-cloud-nirvana-v1.pptx",
+    "FileSizeBefore": 15626170,
+    "FileSizeAfter": 11900213,
+    "Errors": [
+      "[/ppt/media/image51.jpeg] Unsupported image crop L/T/R/B=52125/0/180/-114"
+    ]
+  },
+  {
     "FileName": "dsyme-fsharp/2017-10-oxford/fsharp-relaxation-given.pptx",
     "FileSizeBefore": 8904158,
     "FileSizeAfter": 7088248
+  },
+  {
+    "FileName": "dsyme-fsharp/2017/2017-10-oxford/fsharp-relaxation-given.pptx",
+    "FileSizeBefore": 8904158,
+    "FileSizeAfter": 7011960
   },
   {
     "FileName": "dsyme-fsharp/2018-04-05-fsharpx/fsharp-code-i-love-given.pptx",
@@ -2440,6 +3109,77 @@
     ]
   },
   {
+    "FileName": "dsyme-fsharp/2018/2018-04-05-fsharpx/fsharp-code-i-love-given.pptx",
+    "FileSizeBefore": 11602818,
+    "FileSizeAfter": 10547962,
+    "Errors": [
+      "[/ppt/media/image26.png] Unsupported image crop L/T/R/B=0/0/-397/45958",
+      "[/ppt/media/image29.png] Unsupported image crop L/T/R/B=-541/61940/0/0"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2018/2018-05-05-code-i-love/fsharp-code-i-love.pptx",
+    "FileSizeBefore": 11902632,
+    "FileSizeAfter": 10881127,
+    "Errors": [
+      "[/ppt/media/image34.png] Unsupported image crop L/T/R/B=0/0/-397/45958",
+      "[/ppt/media/image37.png] Unsupported image crop L/T/R/B=-541/61940/0/0"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2018/2018-05-25-malaga/fsharp-relaxation.pptx",
+    "FileSizeBefore": 12611044,
+    "FileSizeAfter": 8296306,
+    "Errors": [
+      "[/ppt/media/image31.png] Unsupported image crop L/T/R/B=0/0/-397/45958"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2018/2018-09-05-exf-meetup/exf-meetup.pptx",
+    "FileSizeBefore": 6500551,
+    "FileSizeAfter": 4264473,
+    "Errors": [
+      "[/ppt/media/image13.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2018/2018-09-27-openfsharp-code-I-love/fsharp-code-i-love-openfsharp.pptx",
+    "FileSizeBefore": 17174317,
+    "FileSizeAfter": 14465043,
+    "Errors": [
+      "[/ppt/media/image29.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image33.png] Unsupported image crop L/T/R/B=0/0/-397/45958",
+      "[/ppt/media/image36.png] Unsupported image crop L/T/R/B=-541/61940/0/0"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2018/2018-09-27-openfsharp-code-I-love/fsharp-code-i-love.pptx",
+    "FileSizeBefore": 11781485,
+    "FileSizeAfter": 10643869,
+    "Errors": [
+      "[/ppt/media/image26.png] Unsupported image crop L/T/R/B=0/0/-397/45958",
+      "[/ppt/media/image29.png] Unsupported image crop L/T/R/B=-541/61940/0/0"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2018/2018-11-08-codemesh/fsharp-code-i-love-codemesh.pptx",
+    "FileSizeBefore": 17649477,
+    "FileSizeAfter": 14632720,
+    "Errors": [
+      "[/ppt/media/image37.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image41.png] Unsupported image crop L/T/R/B=0/0/-397/45958",
+      "[/ppt/media/image44.png] Unsupported image crop L/T/R/B=-541/61940/0/0"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2018/2018-11-29-imperial/fsharp-relaxation.pptx",
+    "FileSizeBefore": 12653084,
+    "FileSizeAfter": 8318543,
+    "Errors": [
+      "[/ppt/media/image54.png] Unsupported image crop L/T/R/B=0/0/-397/45958"
+    ]
+  },
+  {
     "FileName": "dsyme-fsharp/2019-02-20-lambdadays/fsharp-code-i-love-lambdadays-given.pptx",
     "FileSizeBefore": 18705563,
     "FileSizeAfter": 11467524,
@@ -2493,6 +3233,76 @@
     "FileSizeAfter": 2559629
   },
   {
+    "FileName": "dsyme-fsharp/2019/2019-02-20-lambdadays/fsharp-code-i-love-lambdadays-given.pptx",
+    "FileSizeBefore": 18705563,
+    "FileSizeAfter": 14769288,
+    "Errors": [
+      "[/ppt/media/image37.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image41.png] Unsupported image crop L/T/R/B=0/0/-397/45958",
+      "[/ppt/media/image45.png] Unsupported image crop L/T/R/B=-541/61940/0/0"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2019/2019-04-05-fsharp-exchange/fsharp-exchange.pptx",
+    "FileSizeBefore": 13148123,
+    "FileSizeAfter": 9318934,
+    "Errors": [
+      "[/ppt/media/image14.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2019/2019-06-20-ndc-oslo-fabulous/fabulous.pptx",
+    "FileSizeBefore": 55710731,
+    "FileSizeAfter": 6353112,
+    "Errors": [
+      "[/ppt/media/image45.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2019/2019-07-16-curryon-fabulous/fabulous.pptx",
+    "FileSizeBefore": 36903619,
+    "FileSizeAfter": 6064601,
+    "Errors": [
+      "[/ppt/media/image58.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2019/2019-09-27-openfsharp/lightning.pptx",
+    "FileSizeBefore": 2018509,
+    "FileSizeAfter": 156890
+  },
+  {
+    "FileName": "dsyme-fsharp/2019/2019-10-15-girl-geek-sydney/fsharp-community.pptx",
+    "FileSizeBefore": 4591276,
+    "FileSizeAfter": 713231
+  },
+  {
+    "FileName": "dsyme-fsharp/2019/2019-10-18-ndc-sydney/fsharp-code-i-love-ndc-sydney.pptx",
+    "FileSizeBefore": 18283001,
+    "FileSizeAfter": 14699367,
+    "Errors": [
+      "[/ppt/media/image40.gif] [NotSupportedException] Animated Gif images are not supported",
+      "[/ppt/media/image44.png] Unsupported image crop L/T/R/B=0/0/-397/45958",
+      "[/ppt/media/image47.png] Unsupported image crop L/T/R/B=-541/61940/0/0"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2019/2019-11-13-buildstuff-functional-uis/functional-uis.pptx",
+    "FileSizeBefore": 38308330,
+    "FileSizeAfter": 6130511,
+    "Errors": [
+      "[/ppt/media/image63.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2019/2019-11-19-buildstuff-kiev/functional-uis.pptx",
+    "FileSizeBefore": 38227296,
+    "FileSizeAfter": 6122003,
+    "Errors": [
+      "[/ppt/media/image62.gif] [NotSupportedException] Animated Gif images are not supported"
+    ]
+  },
+  {
     "FileName": "dsyme-fsharp/2020-06-04-fsharpconf/on-independence.pptx",
     "FileSizeBefore": 2465927,
     "FileSizeAfter": 745263
@@ -2501,6 +3311,16 @@
     "FileName": "dsyme-fsharp/2020-06-10-ndc-oslo/functional-data-changing.pptx",
     "FileSizeBefore": 7411137,
     "FileSizeAfter": 1050098
+  },
+  {
+    "FileName": "dsyme-fsharp/2020/2020-06-04-fsharpconf/on-independence.pptx",
+    "FileSizeBefore": 2465927,
+    "FileSizeAfter": 720548
+  },
+  {
+    "FileName": "dsyme-fsharp/2020/2020-06-10-ndc-oslo/functional-data-changing.pptx",
+    "FileSizeBefore": 7411137,
+    "FileSizeAfter": 948137
   },
   {
     "FileName": "dsyme-fsharp/2021-05-04-yow-lambda-aust/fsharp-code-i-love-yow-australia.pptx",
@@ -2568,5 +3388,178 @@
     "FileName": "dsyme-fsharp/2021-12-01-ndc-oslo/whats-new-fsharp-5-6.pptx",
     "FileSizeBefore": 8902278,
     "FileSizeAfter": 7382765
+  },
+  {
+    "FileName": "dsyme-fsharp/2021/2021-05-04-yow-lambda-aust/fsharp-code-i-love-yow-australia.pptx",
+    "FileSizeBefore": 11897493,
+    "FileSizeAfter": 11007041,
+    "Errors": [
+      "[/ppt/media/image42.png] Unsupported image crop L/T/R/B=0/0/-397/45958",
+      "[/ppt/media/image45.png] Unsupported image crop L/T/R/B=-541/61940/0/0"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2021/2021-05-29-siberia-codefest/fsharp-relaxation.pptx",
+    "FileSizeBefore": 8317999,
+    "FileSizeAfter": 6986404
+  },
+  {
+    "FileName": "dsyme-fsharp/2021/2021-06-21-hopl/The Early History of FSharp.pptx",
+    "FileSizeBefore": 5161379,
+    "FileSizeAfter": 2110275
+  },
+  {
+    "FileName": "dsyme-fsharp/2021/2021-06-21-hopl/the-early-history-of-fsharp-given.pptx",
+    "FileSizeBefore": 4471969,
+    "FileSizeAfter": 1667217
+  },
+  {
+    "FileName": "dsyme-fsharp/2021/2021-07-22-net-show-functional-first/functional-first.pptx",
+    "FileSizeBefore": 16808002,
+    "FileSizeAfter": 10845696,
+    "Errors": [
+      "[/ppt/media/image44.png] Unsupported image crop L/T/R/B=-541/61940/0/0"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2021/2021-08-07-fwdays-kiev/fsharp-relaxation.pptx",
+    "FileSizeBefore": 14119020,
+    "FileSizeAfter": 6791706
+  },
+  {
+    "FileName": "dsyme-fsharp/2021/2021-08-26-ml-workshop/the-early-history-of-fsharp.pptx",
+    "FileSizeBefore": 12324393,
+    "FileSizeAfter": 7909980
+  },
+  {
+    "FileName": "dsyme-fsharp/2021/2021-10-18-rebase-static-dynamic/perspectives-on-static-dynamic.pptx",
+    "FileSizeBefore": 6572052,
+    "FileSizeAfter": 6070929
+  },
+  {
+    "FileName": "dsyme-fsharp/2021/2021-11-09-dotnet-conf/dotnetconf2021-deck-fsharp-6.pptx",
+    "FileSizeBefore": 10587167,
+    "FileSizeAfter": 6085455
+  },
+  {
+    "FileName": "dsyme-fsharp/2021/2021-11-10-codemotion/fsharp-relaxation.pptx",
+    "FileSizeBefore": 8645334,
+    "FileSizeAfter": 6778073
+  },
+  {
+    "FileName": "dsyme-fsharp/2021/2021-11-17-fsharp-london/whats-new-fsharp-5-6.pptx",
+    "FileSizeBefore": 8891015,
+    "FileSizeAfter": 7337755
+  },
+  {
+    "FileName": "dsyme-fsharp/2021/2021-12-01-ndc-oslo/whats-new-fsharp-5-6.pptx",
+    "FileSizeBefore": 8902278,
+    "FileSizeAfter": 7348899
+  },
+  {
+    "FileName": "dsyme-fsharp/2023/2023-02-summarize-all-things/Don, Show \u0026 Tell, Summarize All The Things, June 2023.pptx",
+    "FileSizeBefore": 2099518,
+    "FileSizeAfter": 1550948
+  },
+  {
+    "FileName": "dsyme-fsharp/2023/2023-03-23-ai-training-day/AI Training Day 23-03-2023.pptx",
+    "FileSizeBefore": 1482760,
+    "FileSizeAfter": 1038325
+  },
+  {
+    "FileName": "dsyme-fsharp/2023/2023-04-sumamrization-lessons/PRBot Summarization - Lessons and Principles for GitHub.pptx",
+    "FileSizeBefore": 588152,
+    "FileSizeAfter": 560368
+  },
+  {
+    "FileName": "dsyme-fsharp/2023/2023-05-extract-edit-apply/Extract-Edit-Apply.pptx",
+    "FileSizeBefore": 930816,
+    "FileSizeAfter": 798012
+  },
+  {
+    "FileName": "dsyme-fsharp/2023/2023-05-msft-proglang-group/Don, Msft ProgLang Group May 2023 - Actual.pptx",
+    "FileSizeBefore": 3929120,
+    "FileSizeAfter": 1591182
+  },
+  {
+    "FileName": "dsyme-fsharp/2023/2023-06-gpt4-with-calc/Don, Show \u0026 Tell, GPT4 with Calc, June 2023.pptx",
+    "FileSizeBefore": 2534169,
+    "FileSizeAfter": 1551739
+  },
+  {
+    "FileName": "dsyme-fsharp/2023/2023-06-huawei-keynote/Don, Edinburgh Keynote, June 2023.pptx",
+    "FileSizeBefore": 5357872,
+    "FileSizeAfter": 2266020
+  },
+  {
+    "FileName": "dsyme-fsharp/2023/2023-08-01-fsharp-keynote-berlin/Don, F# Keynote, Berlin Sep 2023.pptx",
+    "FileSizeBefore": 5344870,
+    "FileSizeAfter": 2252866
+  },
+  {
+    "FileName": "dsyme-fsharp/2023/2023-08-23-msft-lang-designers-eea/Don, Lang Designers, Extract-Edit-Apply-to-SW, Aug 2023.pptx",
+    "FileSizeBefore": 992295,
+    "FileSizeAfter": 834551
+  },
+  {
+    "FileName": "dsyme-fsharp/2024/2024-04-01-rise-copilot-workspace/Don, Copilot Workspace, RiSE, Feb  2024.pptx",
+    "FileSizeBefore": 988465,
+    "FileSizeAfter": 830822
+  },
+  {
+    "FileName": "dsyme-fsharp/2024/2024-06-01-kcl-copilot-workspace/Don, Copilot Workspace, KCL, May 23 2024.pptx",
+    "FileSizeBefore": 1264333,
+    "FileSizeAfter": 1104953
+  },
+  {
+    "FileName": "dsyme-fsharp/2024/2024-10-kcl-informal/Don, Copilot Workspace, KCL Informal, Oct 15 2024.pptx",
+    "FileSizeBefore": 1985036,
+    "FileSizeAfter": 1883249
+  },
+  {
+    "FileName": "dsyme-fsharp/2025/2025-03-24-kcl-first-year-students/Don KCL Lecture March 2025.pptx",
+    "FileSizeBefore": 16802170,
+    "FileSizeAfter": 2899739
+  },
+  {
+    "FileName": "dsyme-fsharp/2025/2025-07-05-cs-schools-education/Don KCL Lecture July 2025.pptx",
+    "FileSizeBefore": 16826985,
+    "FileSizeAfter": 2924433
+  },
+  {
+    "FileName": "dsyme-fsharp/2025/AIware 2025 Keynote (short).pptx",
+    "FileSizeBefore": 1803475,
+    "FileSizeAfter": 215537
+  },
+  {
+    "FileName": "dsyme-fsharp/2026/Agentic Repository Automation Revolution.pptx",
+    "FileSizeBefore": 10991024,
+    "FileSizeAfter": 7788904
+  },
+  {
+    "FileName": "dsyme-fsharp/2026/Agentic Repository Automation vetss.pptx",
+    "FileSizeBefore": 11066606,
+    "FileSizeAfter": 7796077
+  },
+  {
+    "FileName": "dsyme-fsharp/2026/Don KCL Lecture March 2026.pptx",
+    "FileSizeBefore": 9013300,
+    "FileSizeAfter": 3436987,
+    "Errors": [
+      "[/ppt/media/image14.jpg] Unsupported image crop L/T/R/B=20895/891/20895/-891"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2026/Don QUT Lecture March 2026.pptx",
+    "FileSizeBefore": 10357312,
+    "FileSizeAfter": 3398721,
+    "Errors": [
+      "[/ppt/media/image15.jpg] Unsupported image crop L/T/R/B=20895/891/20895/-891"
+    ]
+  },
+  {
+    "FileName": "dsyme-fsharp/2026/Repo Automation 2026.pptx",
+    "FileSizeBefore": 9761499,
+    "FileSizeAfter": 7313715
   }
 ]

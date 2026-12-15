@@ -120,6 +120,83 @@ public class SkiaSharpStrategyTests
     }
 
     [Test]
+    public async Task AnimatedGifIsRejected()
+    {
+        byte[] gifBytes =
+        [
+            0x47, 0x49, 0x46, 0x38, 0x39, 0x61, 0x01, 0x00, 0x01, 0x00, 0x80, 0x00, 0x00, 0x00, 0x00, 0x00,
+            0xff, 0xff, 0xff, 0x21, 0xff, 0x0b, 0x4e, 0x45, 0x54, 0x53, 0x43, 0x41, 0x50, 0x45, 0x32, 0x2e,
+            0x30, 0x03, 0x01, 0x00, 0x00, 0x00, 0x21, 0xf9, 0x04, 0x00, 0x0a, 0x00, 0x00, 0x00, 0x2c, 0x00,
+            0x00, 0x00, 0x00, 0x01, 0x00, 0x01, 0x00, 0x00, 0x02, 0x02, 0x44, 0x01, 0x00, 0x21, 0xf9, 0x04,
+            0x00, 0x0a, 0x00, 0x00, 0x00, 0x2c, 0x00, 0x00, 0x00, 0x00, 0x01, 0x00, 0x01, 0x00, 0x00, 0x02,
+            0x02, 0x4c, 0x01, 0x00, 0x3b,
+        ];
+        using var input = new MemoryStream(gifBytes);
+        var message = "";
+        try
+        {
+            using var output = CreateStrategy().Transform(input, null, null);
+        }
+        catch (NotSupportedException e)
+        {
+            message = e.Message;
+        }
+
+        await Assert.That(message).Contains("Animated");
+        await Assert.That(input.CanRead).IsTrue();
+    }
+
+    [Test]
+    public async Task LargeReductionDoesNotAlias()
+    {
+        using var bitmap = new SKBitmap(400, 400, SKColorType.Rgba8888, SKAlphaType.Opaque);
+        bitmap.Erase(SKColors.Black);
+        for (var x = 0; x < bitmap.Width; x += 10)
+        for (var y = 0; y < bitmap.Height; y++)
+            bitmap.SetPixel(x, y, SKColors.White);
+
+        using var input = new MemoryStream(Encode(bitmap, SKEncodedImageFormat.Png, 100));
+        using var output = CreateStrategy().Transform(input, null, new Size(40, 40))
+            ?? throw new InvalidOperationException("Image transform returned no output");
+        using var codec = CreateCodec(output);
+        var decodeInfo = codec.Info.WithColorType(SKColorType.Rgba8888).WithAlphaType(SKAlphaType.Unpremul);
+        using var decoded = SKBitmap.Decode(codec, decodeInfo)
+            ?? throw new InvalidOperationException("Unable to decode transformed image");
+
+        double meanRed = 0;
+        for (var y = 0; y < decoded.Height; y++)
+        for (var x = 0; x < decoded.Width; x++)
+            meanRed += decoded.GetPixel(x, y).Red;
+        meanRed /= decoded.Width * decoded.Height;
+
+        await Assert.That(decoded.Width).IsEqualTo(40);
+        await Assert.That(decoded.Height).IsEqualTo(40);
+        await Assert.That(meanRed is > 10 and < 60).IsTrue();
+    }
+
+    [Test]
+    public async Task ApplyOriginKeepsTransparencyAndColorSpace()
+    {
+        using var colorSpace = SKColorSpace.CreateSrgbLinear();
+        using var bitmap = new SKBitmap(
+            new SKImageInfo(2, 1, SKColorType.Rgba8888, SKAlphaType.Unpremul, colorSpace)
+        );
+        bitmap.SetPixel(0, 0, new SKColor(255, 0, 0, 128));
+        bitmap.SetPixel(1, 0, new SKColor(0, 0, 255, 128));
+
+        using var result = SkiaSharpStrategy.ApplyOrigin(bitmap, SKEncodedOrigin.RightTop)
+            ?? throw new InvalidOperationException("Image origin was not applied");
+        var pixel = result.GetPixel(0, 0);
+
+        await Assert.That(result.Width).IsEqualTo(1);
+        await Assert.That(result.Height).IsEqualTo(2);
+        await Assert.That(result.AlphaType).IsEqualTo(SKAlphaType.Premul);
+        await Assert.That(SKColorSpace.Equal(result.ColorSpace, bitmap.ColorSpace)).IsTrue();
+        await Assert.That(pixel.Alpha > 0).IsTrue();
+        await Assert.That(pixel.Red > pixel.Blue).IsTrue();
+    }
+
+    [Test]
     public async Task NonPositiveDegreeOfParallelismUsesDefault()
     {
         using var bitmap = new SKBitmap(200, 200, SKColorType.Rgba8888, SKAlphaType.Opaque);
