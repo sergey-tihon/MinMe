@@ -17,7 +17,9 @@ public class SkiaSharpStrategy(
     SKJpegEncoderOptions? jpegOptions = null
 ) : ImageBaseStrategy(streamManager)
 {
-    private static readonly SKSamplingOptions Sampling = new(SKCubicResampler.Mitchell);
+    private static readonly SKSamplingOptions CubicSampling = new(SKCubicResampler.Mitchell);
+    // Trilinear mipmaps prefilter large reductions that a fixed-support cubic would alias.
+    private static readonly SKSamplingOptions MipmapSampling = new(SKFilterMode.Linear, SKMipmapMode.Linear);
 
     private readonly SKPngEncoderOptions _pngOptions = pngOptions ?? SKPngEncoderOptions.Default;
     private readonly SKJpegEncoderOptions _jpegOptions =
@@ -30,6 +32,9 @@ public class SkiaSharpStrategy(
         using var codec =
             SKCodec.Create(new SKManagedStream(imageStream, disposeManagedStream: false), out var result)
             ?? throw new NotSupportedException($"Unsupported image format ({result})");
+
+        if (codec.FrameCount > 1)
+            throw new NotSupportedException($"Animated {codec.EncodedFormat} images are not supported");
 
         var alphaType = codec.Info.AlphaType == SKAlphaType.Opaque ? SKAlphaType.Opaque : SKAlphaType.Unpremul;
         var decodeInfo = codec.Info.WithColorType(SKColorType.Rgba8888).WithAlphaType(alphaType);
@@ -45,10 +50,14 @@ public class SkiaSharpStrategy(
         var image = cropped ?? orientedImage;
         var currentSize = new Size(image.Width, image.Height);
         var newSize = GetFinalSize(currentSize, size);
+        var sampling =
+            newSize.Width * 2 < currentSize.Width || newSize.Height * 2 < currentSize.Height
+                ? MipmapSampling
+                : CubicSampling;
 
         using var resized =
             newSize != currentSize
-                ? image.Resize(image.Info.WithSize(newSize.Width, newSize.Height), Sampling)
+                ? image.Resize(image.Info.WithSize(newSize.Width, newSize.Height), sampling)
                     ?? throw new InvalidOperationException("Unable to resize image")
                 : null;
         image = resized ?? image;
@@ -89,7 +98,7 @@ public class SkiaSharpStrategy(
         }
     }
 
-    private static SKBitmap? ApplyOrigin(SKBitmap source, SKEncodedOrigin origin)
+    internal static SKBitmap? ApplyOrigin(SKBitmap source, SKEncodedOrigin origin)
     {
         if (origin is SKEncodedOrigin.TopLeft or SKEncodedOrigin.Default)
             return null;
@@ -109,12 +118,13 @@ public class SkiaSharpStrategy(
                 or SKEncodedOrigin.RightTop
                 or SKEncodedOrigin.RightBottom
                 or SKEncodedOrigin.LeftBottom;
-        var oriented = new SKBitmap(
+        var info = source.Info.WithSize(
             swapsDimensions ? source.Height : source.Width,
-            swapsDimensions ? source.Width : source.Height,
-            source.Info.ColorType,
-            source.Info.AlphaType
+            swapsDimensions ? source.Width : source.Height
         );
+        if (info.AlphaType == SKAlphaType.Unpremul)
+            info = info.WithAlphaType(SKAlphaType.Premul);
+        var oriented = new SKBitmap(info);
         try
         {
             using var canvas = new SKCanvas(oriented);
@@ -152,7 +162,7 @@ public class SkiaSharpStrategy(
                     canvas.RotateDegrees(270);
                     break;
             }
-            canvas.DrawBitmap(source, 0, 0, Sampling);
+            canvas.DrawBitmap(source, 0, 0);
             return oriented;
         }
         catch

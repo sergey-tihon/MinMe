@@ -94,12 +94,13 @@ internal abstract class OptimizerBase<TRootPart>(
         // transform those independent streams in parallel, then commit results serially.
         foreach (var batch in imagesMetadata.Chunk(degreeOfParallelism))
         {
-            var sources = new List<(string Key, ImageMetadata Metadata, Stream Source)>(batch.Length);
+            var sources = new List<(string Key, ImageMetadata Metadata, ImageCrop? Crop, Stream Source)>(batch.Length);
             foreach (var pair in batch)
             {
                 if (IsIgnoredImagePart(pair.Value.ImagePart))
                     continue;
 
+                var crop = SelectCrop(pair.Value, diagnostic);
                 try
                 {
                     using var partStream = pair.Value.ImagePart.GetStream(FileMode.Open, FileAccess.Read);
@@ -111,7 +112,7 @@ internal abstract class OptimizerBase<TRootPart>(
                     {
                         partStream.CopyTo(source);
                         source.Position = 0;
-                        sources.Add((pair.Key, pair.Value, source));
+                        sources.Add((pair.Key, pair.Value, crop, source));
                     }
                     catch
                     {
@@ -140,7 +141,7 @@ internal abstract class OptimizerBase<TRootPart>(
                         var source = sources[index];
                         try
                         {
-                            resizeResults[index] = ResizeImage(source.Metadata, source.Source, diagnostic);
+                            resizeResults[index] = ResizeImage(source.Metadata, source.Crop, source.Source);
                         }
                         catch (Exception e)
                         {
@@ -185,35 +186,30 @@ internal abstract class OptimizerBase<TRootPart>(
             _ => false,
         };
 
+    private static ImageCrop? SelectCrop(ImageMetadata meta, OptimizeDiagnostic diagnostic)
+    {
+        var crops = meta.Crops.Distinct().ToList();
+        if (crops.Count != 1)
+            return null;
+
+        var crop = crops[0];
+        if (crop.IsValid())
+            return crop;
+
+        var message = $"Unsupported image crop L/T/R/B={crop.Left}/{crop.Top}/{crop.Right}/{crop.Bottom}";
+        diagnostic.Errors.Add(new OptimizeError(meta.ImagePart.Uri.OriginalString, message));
+        return null;
+    }
+
     private (Stream? ImageStream, ImageCrop? Crop) ResizeImage(
         ImageMetadata meta,
-        Stream sourceStream,
-        OptimizeDiagnostic diagnostic
+        ImageCrop? crop,
+        Stream sourceStream
     )
     {
-        ImageCrop? crop = null;
-        var crops = meta.Crops.Distinct().ToList();
-        if (crops.Count == 1)
-        {
-            if (crops[0].IsValid())
-            {
-                crop = crops.First();
-            }
-            else
-            {
-                var imgCrop = crops.First();
-                var message =
-                    $"Unsupported image crop L/T/R/B={imgCrop.Left}/{imgCrop.Top}/{imgCrop.Right}/{imgCrop.Bottom}";
-                lock (_errorsLock)
-                    diagnostic.Errors.Add(
-                        new OptimizeError(meta.ImagePart.Uri.OriginalString, message)
-                    );
-            }
-        }
-
         // Get new image size based on usage meta
         var newSize =
-            crops.Count > 1
+            meta.Crops.Distinct().Skip(1).Any()
                 ? (Size?)null // We cannot resize if more than 1 crop in identified
                 : meta
                     .Sizes.Aggregate(new Size(), Converters.Expand)
