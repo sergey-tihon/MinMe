@@ -19,7 +19,8 @@
     <PackageReference Include="System.Reactive" Version="7.0.0" />
     <PackageReference Include="Avalonia.Controls.DataGrid" Version="12.1.2" />
     <PackageReference Include="Devolutions.AvaloniaTheme.MacOS" Version="2026.11.5" />
-    <!-- Clippit requires this package; exclude its NoDependencies assets so Avalonia supplies fontconfig-backed Skia. -->
+    <!-- Keep Linux native Skia at the managed 4.159.0 version; exclude the duplicate NoDependencies asset. -->
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux" Version="4.159.0" />
     <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.159.0" ExcludeAssets="all" />
     <PackageReference Include="Clippit" Version="3.10.5" />
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
